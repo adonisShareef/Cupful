@@ -1,0 +1,255 @@
+[
+  {
+    "id": "n01",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "You've both been so busy that you feel like roommates. Nothing is wrong. Something is missing.",
+    "options": {
+      "words": "I need to hear them say they miss me, and miss us.",
+      "time": "I need one whole day together with both phones switched off.",
+      "acts": "I need them to clear some things off both our plates so we have room for each other.",
+      "gifts": "I'd love a small surprise that shows they've still been paying attention to me.",
+      "touch": "I need a real kiss, the kind that isn't just a habit on the way out the door."
+    },
+    "talk": "When did you last feel really close to me?"
+  },
+  {
+    "id": "n02",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "Lately you want more physical affection than your partner does.",
+    "options": {
+      "words": "I need to hear that it isn't about me, and what is going on for them.",
+      "time": "I need time together where nothing is expected of either of us.",
+      "acts": "I need them to deal with whatever is draining them, so there is energy left for us.",
+      "gifts": "I'd love them to set a mood on purpose for me: candles, a playlist they made.",
+      "touch": "I need more of the everyday kind: holding hands, hugs, leaning on each other."
+    },
+    "talk": "Which kind of touch makes you feel loved, and which feels like pressure?"
+  },
+  {
+    "id": "n03",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "Right now you need less touch than your partner does, and you feel guilty about it.",
+    "options": {
+      "words": "I need to hear that I don't owe them anything, and that they love me either way.",
+      "time": "I need us to be close in other ways for a while, like long talks or a shared project.",
+      "acts": "I need help with whatever is wearing me out.",
+      "gifts": "I'd love small kindnesses that come with no pressure attached.",
+      "touch": "I need touch to be gentle and on my terms for now."
+    },
+    "talk": "What helps you feel close when you're tired or touched-out?"
+  },
+  {
+    "id": "n04",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "Your anniversary is coming up.",
+    "options": {
+      "words": "I want a letter about our year, read aloud to me.",
+      "time": "I want us to recreate our first date.",
+      "acts": "I want every detail planned for me, so all I do is show up.",
+      "gifts": "I want a gift that points to a memory only the two of us have.",
+      "touch": "I want a slow dance in the kitchen."
+    },
+    "talk": "Which of our memories would you relive?"
+  },
+  {
+    "id": "n05",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "You realize you don't know what they've really been thinking about lately. They haven't asked you either.",
+    "options": {
+      "words": "I need them to ask me real questions about what's going on inside me.",
+      "time": "I need a long walk together with nowhere to be.",
+      "acts": "I need them to start a small daily ritual for us, and keep it going.",
+      "gifts": "I'd love a notebook that we write in and pass back and forth.",
+      "touch": "I need us lying face to face, talking in the dark."
+    },
+    "talk": "What question do you wish I'd ask you?"
+  },
+  {
+    "id": "n06",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "You're together but lonely: side by side on separate screens every night.",
+    "options": {
+      "words": "I need them to ask about my day and want the real answer.",
+      "time": "I need one evening a week with no screens at all.",
+      "acts": "I need them to plan something for the two of us to do.",
+      "gifts": "I'd love them to bring home a game or a puzzle for two.",
+      "touch": "I need us on the same couch at least, curled up, watching the same screen."
+    },
+    "talk": "What did we used to do that we've stopped doing?"
+  },
+  {
+    "id": "n07",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "You feel most yourself when you're playful, and lately everything between you is serious.",
+    "options": {
+      "words": "I want flirty messages from them in the middle of a workday.",
+      "time": "I want them to take me on a spontaneous, slightly ridiculous date.",
+      "acts": "I want them to handle the serious stuff so there's room for us to play.",
+      "gifts": "I want a silly present that only makes sense as our inside joke.",
+      "touch": "I want to be chased around the kitchen."
+    },
+    "talk": "When do you feel most playful with me?"
+  },
+  {
+    "id": "n08",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "You feel loved, but not wanted.",
+    "options": {
+      "words": "I need them to tell me, in specifics, the effect I have on them.",
+      "time": "I need a real date night where they dress up and take me out.",
+      "acts": "I need them to arrange the whole evening so I can just enjoy it.",
+      "gifts": "I'd love something they chose because they pictured me in it.",
+      "touch": "I need to be reached for in a way that clearly isn't habit."
+    },
+    "talk": "What makes you feel wanted, not only loved?"
+  },
+  {
+    "id": "n09",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "You've started going to bed at different times, and bed was where you used to really talk.",
+    "options": {
+      "words": "I'd love a note left on my pillow when they go to bed first.",
+      "time": "I need them to keep my hours a few nights a week so we go to bed together.",
+      "acts": "I need them to rearrange their schedule to protect the time we overlap.",
+      "gifts": "I'd love a small surprise left by the bed now and then.",
+      "touch": "I need them to half-wake and pull me close when I get in."
+    },
+    "talk": "What's your favorite time of day with me?"
+  },
+  {
+    "id": "n10",
+    "status": "active",
+    "added": "2026-12-22",
+    "give": true,
+    "text": "Your partner says, \"I feel like you don't really see me lately.\"",
+    "options": {
+      "words": "I'd tell them what I've noticed about them recently, in detail.",
+      "time": "I'd give them my undivided attention tonight, and regularly after that.",
+      "acts": "I'd act on something they've mentioned wanting.",
+      "gifts": "I'd give them something that proves I've been listening.",
+      "touch": "I'd hold their face and look them in the eye."
+    },
+    "talk": "When do you feel most seen by me?"
+  },
+  {
+    "id": "n11",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "A big life change, a new job or a move, has swallowed your couple time for months.",
+    "options": {
+      "words": "I need to hear that this is a season, and that I'm still their person.",
+      "time": "I need a regular date in the calendar that is protected like a meeting.",
+      "acts": "I need them to sort out the logistics so that date can really happen.",
+      "gifts": "I'd love small tokens that keep us connected until things calm down.",
+      "touch": "I need thirty seconds of real hugging every day, whatever else is going on."
+    },
+    "talk": "What's the minimum we need to stay us in a busy season?"
+  },
+  {
+    "id": "n12",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "You shared a dream or an odd idea, and they laughed it off.",
+    "options": {
+      "words": "I need them to say they were careless, and ask me to tell them again.",
+      "time": "I need them to hear the whole idea over a long, unhurried dinner.",
+      "acts": "I need them to help me take the first step toward it.",
+      "gifts": "I'd love them to get me the first thing I would need to start.",
+      "touch": "I need them to come and sit close, and let me start over."
+    },
+    "talk": "Which dream have you been shy to say out loud?"
+  },
+  {
+    "id": "n13",
+    "status": "active",
+    "added": "2026-12-23",
+    "text": "You've been together a long time, and you miss the excitement of the early days.",
+    "options": {
+      "words": "I need them to flirt with me and tell me what they still find attractive about me.",
+      "time": "I need them to take me on a date like the ones we used to have.",
+      "acts": "I need them to plan a surprise evening from start to finish.",
+      "gifts": "I'd love a small romantic gift for no reason, like in the beginning.",
+      "touch": "I need them to kiss me the way they did when we first met."
+    },
+    "talk": "What do you miss from when we first got together?"
+  },
+  {
+    "id": "n14",
+    "status": "active",
+    "added": "2026-12-23",
+    "text": "You want to try something new together, and they tend to prefer the familiar.",
+    "options": {
+      "words": "I need them to say they're willing to try because it matters to me.",
+      "time": "I need them to give it one real go with me.",
+      "acts": "I need them to book it, so I know they're committed.",
+      "gifts": "I'd love them to buy us what we need to get started.",
+      "touch": "I need them to hold my hand through the awkward first attempt."
+    },
+    "talk": "What's something new you'd like us to try?"
+  },
+  {
+    "id": "n15",
+    "status": "active",
+    "added": "2026-12-23",
+    "text": "You've been apart for two weeks, and they're finally home.",
+    "options": {
+      "words": "I need them to tell me everything, and to say how much they missed me.",
+      "time": "I need a whole evening with them and nobody else.",
+      "acts": "I need them to leave their bags for tomorrow and have nothing else to do tonight.",
+      "gifts": "I'd love something small they picked out for me while they were away.",
+      "touch": "I need a very long hug at the door."
+    },
+    "talk": "What's the first thing you want when we've been apart?"
+  },
+  {
+    "id": "n16",
+    "status": "active",
+    "added": "2026-12-23",
+    "text": "You're in bed at the end of a long day, and neither of you is ready to sleep.",
+    "options": {
+      "words": "I need them to tell me one thing they appreciated about me today.",
+      "time": "I need us to talk for a while with the lights off.",
+      "acts": "I need them to set the alarm and lock up so I can stay in bed.",
+      "gifts": "I'd love them to bring me tea or a glass of water without being asked.",
+      "touch": "I need them to hold me while we talk."
+    },
+    "talk": "What's your favorite thing we do before sleep?"
+  },
+  {
+    "id": "n17",
+    "status": "active",
+    "added": "2026-12-23",
+    "text": "They seem distracted and distant today, and you don't know why.",
+    "options": {
+      "words": "I need them to tell me what's on their mind, even if it isn't about me.",
+      "time": "I need ten minutes of their full attention so we can check in with each other.",
+      "acts": "I need them to let me help with whatever is weighing on them.",
+      "gifts": "I'd love a small sign from them that we're okay, like a message during the day.",
+      "touch": "I need a hug from them that lasts longer than usual."
+    },
+    "talk": "How can I tell when you need space and when you need me?"
+  },
+  {
+    "id": "n18",
+    "status": "active",
+    "added": "2026-12-23",
+    "text": "You've realized you laugh more with your friends than with each other lately.",
+    "options": {
+      "words": "I need them to joke around with me the way they used to.",
+      "time": "I need us to do something silly together this week.",
+      "acts": "I need them to plan a fun night out for us.",
+      "gifts": "I'd love a ridiculous little present that makes me laugh.",
+      "touch": "I need them to grab me for a dance in the kitchen."
+    },
+    "talk": "What used to make us laugh the hardest?"
+  }
+]

@@ -1,0 +1,255 @@
+[
+  {
+    "id": "r01",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "You notice yourself going quiet in a disagreement, the same way you did as a kid when the adults at home fought. You're not angry. You've just left the room in your head. What brings you back?",
+    "options": {
+      "words": "I need to hear that they're not going anywhere and that I can take my time.",
+      "time": "I need them to pause the argument and sit with me until I'm ready to talk.",
+      "acts": "I need them to quietly sort out the thing we were arguing about.",
+      "gifts": "I'd love to find a small peace offering later, like my favorite snack and a note.",
+      "touch": "I need them to sit right next to me and take my hand without saying anything."
+    },
+    "talk": "What did disagreement look like in the home you grew up in?"
+  },
+  {
+    "id": "r02",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "One of your parents rarely said they were proud of you. You've just hit a milestone, and you can feel the old hunger for someone to notice.",
+    "options": {
+      "words": "I need them to tell me exactly what they saw me do to get here.",
+      "time": "I need them to clear the whole evening to celebrate with me.",
+      "acts": "I need them to take over my chores for the day so I can enjoy it.",
+      "gifts": "I'd love a keepsake from them that marks the day.",
+      "touch": "I need a big, long hug the second they hear the news."
+    },
+    "talk": "Whose approval did you work hardest for growing up?"
+  },
+  {
+    "id": "r03",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "You watched a relationship in your family fall apart slowly. Sometimes, when things are calm between you two, you catch yourself waiting for it to go wrong. What quiets that?",
+    "options": {
+      "words": "I need them to tell me, without being asked, why they keep choosing me.",
+      "time": "I need one weekly ritual together that never gets cancelled.",
+      "acts": "I need them to keep their small promises every time, without reminders.",
+      "gifts": "I'd love small signs that I was on their mind while we were apart.",
+      "touch": "I need us to fall asleep wrapped up together most nights."
+    },
+    "talk": "Which relationship from your childhood do you never want to repeat?"
+  },
+  {
+    "id": "r04",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "In your family, love was done, never said, and nobody asked for comfort. Tonight you need some and don't know how to ask. What would be easiest to receive?",
+    "options": {
+      "words": "I need them to say, \"I can tell you're not okay. You don't have to ask.\"",
+      "time": "I need them to cancel their plans and stay in with me.",
+      "acts": "I need them to make dinner and look after me without discussing it.",
+      "gifts": "I'd love them to turn up with the comfort food I'd never buy for myself.",
+      "touch": "I need them to come and lie down next to me and pull me in."
+    },
+    "talk": "How was love shown in your family: said, done, or just assumed?"
+  },
+  {
+    "id": "r05",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "You grew up as the responsible one, the kid who looked after everybody. You're exhausted, and part of you believes resting means failing someone.",
+    "options": {
+      "words": "I need them to tell me I've carried enough and I'm allowed to rest.",
+      "time": "I need them to plan a do-nothing day with me and protect it from interruptions.",
+      "acts": "I need them to take over my whole to-do list for the weekend.",
+      "gifts": "I'd love them to book and pay for something restful, so I can't back out.",
+      "touch": "I need them to rub my shoulders until I finally relax."
+    },
+    "talk": "When did you first become the one who takes care of things?"
+  },
+  {
+    "id": "r06",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "A parent of yours used to go cold and silent when upset. Your partner has been quiet all evening, for reasons that have nothing to do with you, and your chest is tight anyway.",
+    "options": {
+      "words": "I need one sentence from them: \"I'm quiet because of work, not because of you.\"",
+      "time": "I need them to put down what they're doing and check in with me for ten minutes.",
+      "acts": "I need a small, ordinary kindness from them, like making my tea the way I like it.",
+      "gifts": "I'd love them to pass me a silly little note or drawing.",
+      "touch": "I need them to come and sit close enough that we're touching."
+    },
+    "talk": "What does silence mean to you, and where did you learn that?"
+  },
+  {
+    "id": "r07",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "You were compared with a sibling or cousin your whole childhood. Your partner casually praises someone else's success, and it stings more than it should.",
+    "options": {
+      "words": "I need to hear what they admire in me that has nothing to do with achievements.",
+      "time": "I need them to listen to the whole story of being compared, start to finish.",
+      "acts": "I need them to show up for my next event, front row.",
+      "gifts": "I'd love them to frame something I made and put it where guests can see it.",
+      "touch": "I need them to put an arm around me right then and keep it there."
+    },
+    "talk": "Who were you measured against growing up?"
+  },
+  {
+    "id": "r08",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "Holidays in your family were tense, and the season still puts you on edge. What helps most?",
+    "options": {
+      "words": "I need them to ask me what I want the holidays to feel like, and listen.",
+      "time": "I need us to start one tradition that belongs only to the two of us.",
+      "acts": "I need them to handle the parts I dread: the calls, the travel, the schedule.",
+      "gifts": "I'd love one present that shows they were paying attention all year.",
+      "touch": "I need them to stay physically close to me through the gatherings."
+    },
+    "talk": "Which holiday memory would you rewrite if you could?"
+  },
+  {
+    "id": "r09",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "You learned early that crying made people uncomfortable. Something breaks you open in front of your partner, and you feel the urge to apologize for it.",
+    "options": {
+      "words": "I need them to tell me I don't have to apologize and that this isn't too much.",
+      "time": "I need them to stay with me, unhurried, with nowhere else to be.",
+      "acts": "I need them to bring water and tissues and take care of the rest of the night.",
+      "gifts": "I'd love a small kindness the next day, like my favorite flowers, with no explanation.",
+      "touch": "I need them to hold me and let me cry on their shoulder."
+    },
+    "talk": "What happened when you cried as a kid?"
+  },
+  {
+    "id": "r10",
+    "status": "active",
+    "added": "2026-12-22",
+    "give": true,
+    "text": "Your partner tells you something about their childhood they've never told anyone. It's heavy. What's your first instinct?",
+    "options": {
+      "words": "I'd tell them how much their trust means to me, and that it changes nothing.",
+      "time": "I'd drop everything and let them talk for as long as they need.",
+      "acts": "I'd take care of everything for the rest of the day so they can rest.",
+      "gifts": "I'd find a way to give them a little of what they missed back then.",
+      "touch": "I'd hold them before saying anything."
+    },
+    "talk": "Is there something you've wanted to tell me but haven't found the moment for?"
+  },
+  {
+    "id": "r11",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "You're afraid of becoming your parent in the ways you swore you wouldn't. You just caught yourself doing the exact thing.",
+    "options": {
+      "words": "I need them to tell me that noticing it already makes me different.",
+      "time": "I need a long walk with them to talk through where it comes from.",
+      "acts": "I need them to help me make a plan, and gently point it out when it happens again.",
+      "gifts": "I'd love them to pay for a book or a session with someone who can help.",
+      "touch": "I need them to hug me until the shame eases."
+    },
+    "talk": "Which trait of your parents scares you most to inherit? Which would you be glad to?"
+  },
+  {
+    "id": "r12",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "Someone important left when you were young: moved out, checked out, or died. When your partner travels or gets distant for a while, an old alarm goes off.",
+    "options": {
+      "words": "I need regular messages from them saying they're thinking of me and will be back soon.",
+      "time": "I need a proper reunion evening when they return, with phones away.",
+      "acts": "I need them to set things up for me before they go: meals, plans, a full tank.",
+      "gifts": "I'd love them to leave something of theirs with me until they're back.",
+      "touch": "I need a long hug when they leave and a longer one when they come home."
+    },
+    "talk": "What does being left feel like in your body?"
+  },
+  {
+    "id": "r13",
+    "status": "active",
+    "added": "2026-12-23",
+    "text": "In your family, affection was earned with good behavior or good grades. When you make a mistake with your partner, part of you expects love to be taken away.",
+    "options": {
+      "words": "I need to hear that their love isn't something I can lose by getting things wrong.",
+      "time": "I need them to stay and spend the evening with me as normal after I mess up.",
+      "acts": "I need them to help me fix the mistake, without a lecture.",
+      "gifts": "I'd love a small kindness from them on a day I've messed up, to prove nothing changed.",
+      "touch": "I need a hug from them right after I admit what I did."
+    },
+    "talk": "What did you have to do to feel loved as a kid?"
+  },
+  {
+    "id": "r14",
+    "status": "active",
+    "added": "2026-12-23",
+    "text": "You grew up in a house where money, illness or a parent's moods made things unpredictable. Now a sudden change of plan rattles you more than it should.",
+    "options": {
+      "words": "I need them to tell me the plan clearly, and tell me early when it changes.",
+      "time": "I need them to sit with me for a few minutes when plans change, until I settle.",
+      "acts": "I need them to sort out the new plan so I'm not left holding the uncertainty.",
+      "gifts": "I'd love them to set up a shared calendar for us, so I can see what's coming.",
+      "touch": "I need them to hold my hand when things shift suddenly."
+    },
+    "talk": "What felt unpredictable when you were growing up?"
+  },
+  {
+    "id": "r15",
+    "status": "active",
+    "added": "2026-12-23",
+    "text": "Nobody in your family ever apologized. Your partner has just said sorry to you, sincerely, and you don't quite know what to do with it.",
+    "options": {
+      "words": "I need them to say it again, plainly, and tell me they mean it.",
+      "time": "I need them to give me time to take it in, without expecting a reply straight away.",
+      "acts": "I need to see the apology in what they do over the next few days.",
+      "gifts": "I'd love a short written apology that I can keep and reread.",
+      "touch": "I need them to hold me so I can feel that it's real."
+    },
+    "talk": "How were apologies handled in your family?"
+  },
+  {
+    "id": "r16",
+    "status": "active",
+    "added": "2026-12-23",
+    "text": "As a child you were the peacemaker between people who fought. You still jump in to smooth things over, even when it costs you.",
+    "options": {
+      "words": "I need them to tell me it isn't my job to keep everyone happy.",
+      "time": "I need them to stay with me after a tense moment and ask how I am.",
+      "acts": "I need them to step in and handle the next tense situation so I don't have to.",
+      "gifts": "I'd love a small thank-you from them for the times I've kept the peace.",
+      "touch": "I need them to pull me close when I've been holding everything together."
+    },
+    "talk": "Whose feelings were you responsible for as a kid?"
+  },
+  {
+    "id": "r17",
+    "status": "active",
+    "added": "2026-12-23",
+    "text": "You were often left to manage on your own as a kid, and you became very independent. Letting your partner help still feels strange.",
+    "options": {
+      "words": "I need them to tell me that needing help doesn't make me less capable.",
+      "time": "I need them to stay nearby while I do it myself, in case I change my mind.",
+      "acts": "I need them to help with one small thing without making it a big deal.",
+      "gifts": "I'd love them to bring me something useful that I'd never ask for.",
+      "touch": "I need a hand on my back that says they're there if I want them."
+    },
+    "talk": "When did you learn to rely only on yourself?"
+  },
+  {
+    "id": "r18",
+    "status": "active",
+    "added": "2026-12-23",
+    "text": "Your parents had a warm, loving relationship, and you sometimes worry that yours has to measure up to it.",
+    "options": {
+      "words": "I need to hear that our relationship doesn't have to look like anyone else's.",
+      "time": "I need us to build our own routines that belong only to us.",
+      "acts": "I need them to do the everyday things my parents did for each other, in their own way.",
+      "gifts": "I'd love us to start our own keepsake tradition, like a photo every anniversary.",
+      "touch": "I need the easy, everyday affection I grew up seeing."
+    },
+    "talk": "What did your parents get right that you'd like us to copy?"
+  }
+]

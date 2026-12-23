@@ -1,0 +1,255 @@
+[
+  {
+    "id": "h01",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "You carry the mental load: appointments, groceries, birthdays. Nobody asked you to, but nobody else does it either.",
+    "options": {
+      "words": "I need them to tell me they see how much I keep track of, and thank me.",
+      "time": "I need a weekly sit-down with them to share out the planning.",
+      "acts": "I need them to take full charge of several things, including remembering them.",
+      "gifts": "I'd love them to pay for something that takes a chunk of the load away, like a cleaner.",
+      "touch": "I need a long hug at the end of the day that says they noticed."
+    },
+    "talk": "What do you keep track of that I don't know about?"
+  },
+  {
+    "id": "h02",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "You come home from a brutal day to a messy house and a partner on the couch.",
+    "options": {
+      "words": "I need them to ask about my day first. Then I can forgive the mess.",
+      "time": "I need the TV off and their full attention on me.",
+      "acts": "I need them to get up and start cleaning without being asked.",
+      "gifts": "I'd love to find out they already ordered my favorite dinner.",
+      "touch": "I need them to pull me down next to them for a minute before anything else."
+    },
+    "talk": "What does a clean-enough home look like to you?"
+  },
+  {
+    "id": "h03",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "You have different standards of tidy and you're the neater one. You've started to feel like a nag.",
+    "options": {
+      "words": "I need to hear that I'm not nagging, and that it matters to them because it matters to me.",
+      "time": "I need us to clean together with music on, so it becomes something we do as a pair.",
+      "acts": "I need them to tidy to my standard without being asked.",
+      "gifts": "I'd love them to buy the organizer I've had my eye on.",
+      "touch": "I need a grateful squeeze from them when the place looks good."
+    },
+    "talk": "Which chore do you secretly hate most?"
+  },
+  {
+    "id": "h04",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "You've moved in together, and it's starting to feel like their place with your stuff in it.",
+    "options": {
+      "words": "I need to be asked what would make the place feel like mine too.",
+      "time": "I need a weekend of rearranging the place together.",
+      "acts": "I need them to clear real space for me: half the closet, half the shelves.",
+      "gifts": "I'd love them to pick something for our home because it's my taste.",
+      "touch": "I need us to fall asleep together on the couch a few times, so the place starts to feel like ours."
+    },
+    "talk": "What makes a place feel like home to you?"
+  },
+  {
+    "id": "h05",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "You cooked something ambitious and it flopped.",
+    "options": {
+      "words": "I want to hear that they love that I tried.",
+      "time": "I want us to sit down, eat it anyway and laugh about it.",
+      "acts": "I want them to do the dishes and order a backup dinner.",
+      "gifts": "I'd love the pan or the cookbook that makes round two work.",
+      "touch": "I want a kiss for the cook."
+    },
+    "talk": "Which small effort of yours do you wish got noticed more?"
+  },
+  {
+    "id": "h06",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "It's Sunday night and the week ahead is packed for both of you. What would make you feel like a team?",
+    "options": {
+      "words": "I need to hear what they admire about how I handle weeks like this.",
+      "time": "I need an hour with them over coffee, planning the week together.",
+      "acts": "I need them to prepare the meals and the laundry so the week runs smoothly.",
+      "gifts": "I'd love a small surprise hidden in my bag for the middle of the week.",
+      "touch": "I need a slow evening on the couch with them, legs tangled."
+    },
+    "talk": "What does being a good team look like to you?"
+  },
+  {
+    "id": "h07",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "You're hosting, and it stresses you out. It doesn't stress your partner at all.",
+    "options": {
+      "words": "I need them to tell me the place already looks great and people are coming to see us, not the house.",
+      "time": "I need them preparing alongside me all afternoon.",
+      "acts": "I need them to take half the list, plus the door, the drinks and the coats.",
+      "gifts": "I'd love them to pick up flowers and the good wine on the way home.",
+      "touch": "I need a calming hand on my back whenever they pass me."
+    },
+    "talk": "What are you afraid people will think of us?"
+  },
+  {
+    "id": "h08",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "They're traveling for a week and the place is too quiet without them.",
+    "options": {
+      "words": "I need a voice message from them every morning and every night.",
+      "time": "I need a video call with them every evening, even if we just eat dinner together on screen.",
+      "acts": "I need them to set things up before they leave so my week is easier.",
+      "gifts": "I'd love a package from them to arrive in the middle of the week.",
+      "touch": "I'd sleep in the hoodie they left behind. That's the honest answer."
+    },
+    "talk": "What do you miss first when I'm away?"
+  },
+  {
+    "id": "h09",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "You realize you only talk logistics now: who's picking up what, what's for dinner.",
+    "options": {
+      "words": "I need them to ask me a real question, like \"What's been on your mind lately?\"",
+      "time": "I need one dinner a week with them, with no devices and no logistics talk.",
+      "acts": "I need them to take on enough of the logistics that there's less to coordinate.",
+      "gifts": "I'd love them to surprise me with tickets to something, so we get out of the house.",
+      "touch": "I need more affection in passing, like a touch on the arm or a kiss on the way by."
+    },
+    "talk": "What have you been thinking about lately that I haven't asked about?"
+  },
+  {
+    "id": "h10",
+    "status": "active",
+    "added": "2026-12-22",
+    "give": true,
+    "text": "Your partner has a deadline week and is barely holding together.",
+    "options": {
+      "words": "I'd leave encouraging notes where they'll find them.",
+      "time": "I'd work quietly in the same room so they're not alone.",
+      "acts": "I'd run the whole household so they don't have to think about it.",
+      "gifts": "I'd keep them supplied with their favorite snacks and coffee.",
+      "touch": "I'd give them shoulder rubs between tasks."
+    },
+    "talk": "What's the most helpful thing I do when you're under pressure? The least?"
+  },
+  {
+    "id": "h11",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "You disagree about how often to have people over. You're the one who needs more quiet.",
+    "options": {
+      "words": "I need to hear that they don't take my need for quiet as rejection.",
+      "time": "I need some evenings at home with them and nobody else.",
+      "acts": "I need them to host somewhere else, or look after the guests so I can slip away.",
+      "gifts": "I'd love a gift that helps me find quiet, like noise-cancelling headphones.",
+      "touch": "I need quiet closeness with them, like reading on the couch with my feet in their lap."
+    },
+    "talk": "How much alone time do you need to feel like yourself?"
+  },
+  {
+    "id": "h12",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "You've both been too tired to cook or clean for a week and the house shows it. You feel like you're failing at being adults.",
+    "options": {
+      "words": "I need them to tell me we're not failing, we're tired, and that's allowed.",
+      "time": "I need us to tackle the house together on Saturday.",
+      "acts": "I need them to get up early and surprise me with a clean kitchen.",
+      "gifts": "I'd love them to order dinner in and declare it a night off.",
+      "touch": "I need a nap together before we deal with any of it."
+    },
+    "talk": "What standard are you holding yourself to that nobody asked for?"
+  },
+  {
+    "id": "h13",
+    "status": "active",
+    "added": "2026-12-23",
+    "text": "You've been cooking almost every night, and you've run out of ideas and energy.",
+    "options": {
+      "words": "I need them to thank me for the meals and tell me which ones they loved.",
+      "time": "I need us to cook together a couple of nights a week.",
+      "acts": "I need them to take over the cooking for a few nights.",
+      "gifts": "I'd love them to book a table or order in as a surprise.",
+      "touch": "I need a hug in the kitchen before I start."
+    },
+    "talk": "Which household job wears you out the most?"
+  },
+  {
+    "id": "h14",
+    "status": "active",
+    "added": "2026-12-23",
+    "text": "You work from home, and they keep interrupting you during the day.",
+    "options": {
+      "words": "I need them to ask, \"Is now a good time?\" before they start talking.",
+      "time": "I need us to plan a proper lunch break together.",
+      "acts": "I need them to handle the things they'd normally interrupt me about.",
+      "gifts": "I'd love them to bring me a coffee and leave it without a word.",
+      "touch": "I need a quick kiss on the head as they pass, and nothing more until I'm done."
+    },
+    "talk": "How do you like to be treated when you're concentrating?"
+  },
+  {
+    "id": "h15",
+    "status": "active",
+    "added": "2026-12-23",
+    "text": "You have very different sleep habits: one of you stays up late and the other gets up early.",
+    "options": {
+      "words": "I need them to say goodnight properly, even if they're staying up.",
+      "time": "I need us to go to bed at the same time a few nights a week.",
+      "acts": "I need them to keep the noise and the lights down when I'm asleep.",
+      "gifts": "I'd love them to get me a sleep mask or earplugs, so we both get what we need.",
+      "touch": "I need them to come and lie with me until I fall asleep."
+    },
+    "talk": "What's your ideal evening routine?"
+  },
+  {
+    "id": "h16",
+    "status": "active",
+    "added": "2026-12-23",
+    "text": "It's the weekend. You want to get things done around the house, and they want to relax.",
+    "options": {
+      "words": "I need them to acknowledge that the list is stressing me out.",
+      "time": "I need us to do the chores together for an hour, then relax together.",
+      "acts": "I need them to pick three things from the list and get them done.",
+      "gifts": "I'd love them to plan a reward for us when the jobs are finished.",
+      "touch": "I need them to pull me onto the couch for ten minutes before I start."
+    },
+    "talk": "What does a good weekend look like to you?"
+  },
+  {
+    "id": "h17",
+    "status": "active",
+    "added": "2026-12-23",
+    "text": "You're redecorating a room, and you can't agree on anything.",
+    "options": {
+      "words": "I need them to tell me they like my taste, even when we disagree.",
+      "time": "I need us to go and look at ideas together until we find something we both like.",
+      "acts": "I need them to do the painting and the lifting once we've decided.",
+      "gifts": "I'd love them to buy the one piece I fell in love with.",
+      "touch": "I need us to laugh about it and hug it out in the paint aisle."
+    },
+    "talk": "Which room in our home feels most like you?"
+  },
+  {
+    "id": "h18",
+    "status": "active",
+    "added": "2026-12-23",
+    "text": "You're fed up with the mess they leave in the bathroom.",
+    "options": {
+      "words": "I need them to say they hear me and that they'll do better.",
+      "time": "I need us to tidy the bathroom together once, so we start fresh.",
+      "acts": "I need them to clean up after themselves every day without being asked.",
+      "gifts": "I'd love them to buy storage that makes it easy to keep tidy.",
+      "touch": "I need a hug and a laugh about it, so it doesn't become a fight."
+    },
+    "talk": "Which small habit of mine drives you up the wall?"
+  }
+]

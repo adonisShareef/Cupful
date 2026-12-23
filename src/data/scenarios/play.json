@@ -1,0 +1,282 @@
+[
+  {
+    "id": "p01",
+    "status": "active",
+    "added": "2026-12-23",
+    "text": "You're both starving and can't decide where to eat. It's getting tense in a funny way.",
+    "options": {
+      "words": "I want them to say, \"You pick, and I promise to love it.\"",
+      "time": "I want us to skip the decision and cook something silly together.",
+      "acts": "I want them to order for both of us so I don't have to think.",
+      "gifts": "I want them to turn up with my favorite takeout as a surprise.",
+      "touch": "I want a hug first. I'm less dramatic once I've had one."
+    },
+    "talk": "Who is worse when hungry, and what's the rescue plan?"
+  },
+  {
+    "id": "p02",
+    "status": "active",
+    "added": "2026-12-23",
+    "text": "You're building flat-pack furniture together and step 14 has defeated you both.",
+    "options": {
+      "words": "I want to hear \"We are an excellent team,\" even though we clearly aren't right now.",
+      "time": "I want us to abandon it, get snacks, and come back to it laughing.",
+      "acts": "I want them to quietly figure out step 14 while I hold the flashlight.",
+      "gifts": "I want them to buy us a celebration treat for when it finally stands up.",
+      "touch": "I want a victory hug when it's done, wobbly shelf and all."
+    },
+    "talk": "What are we surprisingly good at doing together?"
+  },
+  {
+    "id": "p03",
+    "status": "active",
+    "added": "2026-12-23",
+    "text": "It's raining, your plans are cancelled, and you have a whole empty day together.",
+    "options": {
+      "words": "I want a long, lazy conversation about everything and nothing.",
+      "time": "I want us to build a blanket fort and take it seriously.",
+      "acts": "I want them to make the pancakes while I stay under the covers.",
+      "gifts": "I want them to pull out a little something they'd been saving for a rainy day.",
+      "touch": "I want to spend most of the day tangled up on the couch."
+    },
+    "talk": "What's your ideal do-nothing day?"
+  },
+  {
+    "id": "p04",
+    "status": "active",
+    "added": "2026-12-23",
+    "text": "You lost a board game to them, badly, and they're being smug about it.",
+    "options": {
+      "words": "I want them to admit I played well, even if it isn't true.",
+      "time": "I want an immediate rematch, best of three.",
+      "acts": "I want the winner to do the dishes. That's justice.",
+      "gifts": "I want a consolation prize, ideally chocolate.",
+      "touch": "I want to be consoled with a cuddle that I pretend not to enjoy."
+    },
+    "talk": "Which of us is the sore loser?"
+  },
+  {
+    "id": "p05",
+    "status": "active",
+    "added": "2026-12-23",
+    "text": "You're on a long car ride together.",
+    "options": {
+      "words": "I want the kind of conversation you only have in a car.",
+      "time": "I want no podcasts, just the two of us and the road.",
+      "acts": "I want them to drive so I can nap and be in charge of snacks.",
+      "gifts": "I want them to have made a playlist with my songs on it.",
+      "touch": "I want their hand on my knee for most of the trip."
+    },
+    "talk": "What's the best conversation we've had in a car?"
+  },
+  {
+    "id": "p06",
+    "status": "active",
+    "added": "2026-12-23",
+    "text": "They wake up before you on a slow weekend morning. What do you hope happens next?",
+    "options": {
+      "words": "I hope they whisper something sweet when I open my eyes.",
+      "time": "I hope they stay in bed until I wake up, so we can be slow together.",
+      "acts": "I hope I wake up to coffee already made.",
+      "gifts": "I hope they've slipped out and come back with pastries.",
+      "touch": "I hope they pull me in closer and go back to sleep."
+    },
+    "talk": "What does a perfect weekend morning look like to you?"
+  },
+  {
+    "id": "p07",
+    "status": "active",
+    "added": "2026-12-23",
+    "text": "You're dancing badly in the kitchen and they walk in.",
+    "options": {
+      "words": "I want them to tell me I'm a terrible dancer and that they love it.",
+      "time": "I want them to drop everything and join in.",
+      "acts": "I want them to take over stirring the dinner so I can keep going.",
+      "gifts": "I want them to put on the song they know I can't resist.",
+      "touch": "I want them to grab my hands and spin me."
+    },
+    "talk": "When do you feel most free to be silly with me?"
+  },
+  {
+    "id": "p08",
+    "status": "active",
+    "added": "2026-12-23",
+    "text": "You have a cold. It's not serious. You're being a baby about it.",
+    "options": {
+      "words": "I want sympathy out of all proportion to the illness.",
+      "time": "I want them on the couch with me, watching whatever I pick.",
+      "acts": "I want soup brought to me as if I were very brave.",
+      "gifts": "I want a little get-well bag: tissues, tea, something sweet.",
+      "touch": "I want my hair stroked while I complain."
+    },
+    "talk": "How do you like to be looked after when it's not serious?"
+  },
+  {
+    "id": "p09",
+    "status": "active",
+    "added": "2026-12-23",
+    "text": "You find an old photo of the two of you from the early days.",
+    "options": {
+      "words": "I want them to tell me what they were thinking the day it was taken.",
+      "time": "I want us to spend the evening going through all the old photos.",
+      "acts": "I want them to finally get our photos printed and organized.",
+      "gifts": "I want them to frame it and put it where I'll see it.",
+      "touch": "I want us to recreate the pose, exactly."
+    },
+    "talk": "What do you remember about us in our first few months?"
+  },
+  {
+    "id": "p10",
+    "status": "active",
+    "added": "2026-12-23",
+    "text": "You're teaching them something you love, and they're hopeless at it.",
+    "options": {
+      "words": "I want them to say they finally see why I love it.",
+      "time": "I want them to keep trying with me, however badly it goes.",
+      "acts": "I want them to help me set everything up and pack it away after.",
+      "gifts": "I want them to get me something for it, to show they take it seriously.",
+      "touch": "I want a kiss for my patience."
+    },
+    "talk": "What would you love to teach me?"
+  },
+  {
+    "id": "p11",
+    "status": "active",
+    "added": "2026-12-23",
+    "text": "You're at a wedding and a slow song comes on.",
+    "options": {
+      "words": "I want them to lean in and say something only I can hear.",
+      "time": "I want them to stay on the dance floor with me until the lights come up.",
+      "acts": "I want them to look after my drink and my shoes so I can dance.",
+      "gifts": "I want them to save a flower from the table for me.",
+      "touch": "I want to be pulled in close and swayed."
+    },
+    "talk": "What's your favorite memory of us at someone else's celebration?"
+  },
+  {
+    "id": "p12",
+    "status": "active",
+    "added": "2026-12-23",
+    "text": "It's your half-birthday. It isn't a real occasion and you know it.",
+    "options": {
+      "words": "I want a ridiculous speech in my honor.",
+      "time": "I want them to declare the evening mine anyway.",
+      "acts": "I want half of my chores done for me. It's only fair.",
+      "gifts": "I want half a cake.",
+      "touch": "I want half-birthday cuddles, full size."
+    },
+    "talk": "What silly occasion should we start celebrating?"
+  },
+  {
+    "id": "p13",
+    "status": "active",
+    "added": "2026-12-23",
+    "text": "You get caught in the rain together with no umbrella.",
+    "options": {
+      "words": "I want them laughing and telling me this will be a good story.",
+      "time": "I want us to give up on staying dry and take the long way home.",
+      "acts": "I want them to run ahead and get the car.",
+      "gifts": "I want them to buy me a hot drink the second we're inside.",
+      "touch": "I want to be pulled under their jacket."
+    },
+    "talk": "Which small disaster of ours became a good memory?"
+  },
+  {
+    "id": "p14",
+    "status": "active",
+    "added": "2026-12-23",
+    "text": "You sent them a meme you think is hilarious.",
+    "options": {
+      "words": "I want a reply that proves they really laughed.",
+      "time": "I want them to call me so we can laugh about it together.",
+      "acts": "I want them to go and find one just as good to send back.",
+      "gifts": "I want them to have it printed on a mug for me one day.",
+      "touch": "I want them to come and find me and laugh into my shoulder."
+    },
+    "talk": "What's our funniest inside joke?"
+  },
+  {
+    "id": "p15",
+    "status": "active",
+    "added": "2026-12-23",
+    "text": "You're cooking dinner together and the kitchen is chaos.",
+    "options": {
+      "words": "I want them to tell me it smells amazing.",
+      "time": "I want music on and both of us in there until it's done.",
+      "acts": "I want them washing up as we go.",
+      "gifts": "I want them to have picked up the one fancy ingredient.",
+      "touch": "I want them to hug me from behind while I stir."
+    },
+    "talk": "What's the best meal we've ever made together?"
+  },
+  {
+    "id": "p16",
+    "status": "active",
+    "added": "2026-12-23",
+    "text": "You're having a great hair day and nobody has noticed.",
+    "options": {
+      "words": "I want them to notice immediately and say so.",
+      "time": "I want them to take me out so it doesn't go to waste.",
+      "acts": "I want them to take a proper photo of me, with effort.",
+      "gifts": "I want flowers to go with the look.",
+      "touch": "I want them to say nothing and just kiss me."
+    },
+    "talk": "What compliment from me would make your day?"
+  },
+  {
+    "id": "p17",
+    "status": "active",
+    "added": "2026-12-23",
+    "text": "You're both exhausted on a Friday night.",
+    "options": {
+      "words": "I want us to lie there and tell each other the best part of the week.",
+      "time": "I want us to do absolutely nothing, together.",
+      "acts": "I want them to handle dinner so I don't have to move.",
+      "gifts": "I want them to come home with the good ice cream.",
+      "touch": "I want to fall asleep on them halfway through a movie."
+    },
+    "talk": "What's your favorite way for us to do nothing?"
+  },
+  {
+    "id": "p18",
+    "status": "active",
+    "added": "2026-12-23",
+    "text": "You're trying a new hobby and you're a beginner again.",
+    "options": {
+      "words": "I want to be cheered on like I'm a professional.",
+      "time": "I want them to come along and be a beginner with me.",
+      "acts": "I want them to drive me there and carry the gear.",
+      "gifts": "I want them to get me the starter kit.",
+      "touch": "I want a proud hug when I show them what I made."
+    },
+    "talk": "What would you try if you knew I'd cheer you on?"
+  },
+  {
+    "id": "p19",
+    "status": "active",
+    "added": "2026-12-23",
+    "text": "It's the first warm evening of the year.",
+    "options": {
+      "words": "I want to sit outside and talk until it gets dark.",
+      "time": "I want a long walk together with no destination.",
+      "acts": "I want them to set up dinner outside.",
+      "gifts": "I want them to bring home the first ice cream of the season.",
+      "touch": "I want us to sit close on the step with our shoulders touching."
+    },
+    "talk": "Which season are we at our best in?"
+  },
+  {
+    "id": "p20",
+    "status": "active",
+    "added": "2026-12-23",
+    "text": "You're scrolling on your phone in bed and they turn the light off.",
+    "options": {
+      "words": "I want them to ask me for one good thing from my day.",
+      "time": "I want us both to put our phones down and talk for ten minutes.",
+      "acts": "I want them to plug my phone in on the other side of the room for me.",
+      "gifts": "I want to find a note under my pillow now and then.",
+      "touch": "I want them to pull me over to their side of the bed."
+    },
+    "talk": "What's your favorite way to end a day with me?"
+  }
+]

@@ -1,0 +1,255 @@
+[
+  {
+    "id": "s01",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "Everything went wrong at work this week and you've started doubting whether you're any good at what you do.",
+    "options": {
+      "words": "I need them to remind me of specific times I was good at my job.",
+      "time": "I need them to listen to the whole story without trying to fix it.",
+      "acts": "I need them to handle dinner, the dishes and tomorrow's errands.",
+      "gifts": "I'd love them to come home with my favorite small treat.",
+      "touch": "I need to lie with my head in their lap."
+    },
+    "talk": "When you vent, do you want solutions or company?"
+  },
+  {
+    "id": "s02",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "You're anxious about something you can't control, a result or a decision that's out of your hands, and you can't sleep.",
+    "options": {
+      "words": "I need to hear them say, \"Whatever happens, we'll handle it together.\"",
+      "time": "I need them to stay up with me, even if they have an early morning.",
+      "acts": "I need them to take over whatever I'd have to deal with tomorrow.",
+      "gifts": "I'd love them to put together a few distractions for the days of waiting.",
+      "touch": "I need them to hold me until my breathing slows down."
+    },
+    "talk": "What do you do with worry you can't act on?"
+  },
+  {
+    "id": "s03",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "You're sick. Properly, miserably sick, for days.",
+    "options": {
+      "words": "I need sweet messages from them through the day asking how I feel.",
+      "time": "I need them to stay home so I know they're in the next room.",
+      "acts": "I need them to take care of everything: soup, medicine, clean sheets.",
+      "gifts": "I'd love a care package with the good tissues, magazines and candy.",
+      "touch": "I need them to rub my back, germs or no germs."
+    },
+    "talk": "How were you looked after when you were sick as a kid?"
+  },
+  {
+    "id": "s04",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "You're burned out and you've lost interest in things you used to love. You're not sad exactly. Just flat.",
+    "options": {
+      "words": "I need them to tell me I don't have to be fun or okay right now.",
+      "time": "I need quiet time together that asks nothing of me, like reading on the same couch.",
+      "acts": "I need them to quietly take things off my plate: fewer plans, fewer requests.",
+      "gifts": "I'd love them to bring back something I used to enjoy, with no pressure to enjoy it.",
+      "touch": "I need long, quiet hugs."
+    },
+    "talk": "How can I tell when you're running on empty?"
+  },
+  {
+    "id": "s05",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "Someone you love is seriously ill, or gone. You don't know what you need.",
+    "options": {
+      "words": "I need them to tell me I don't have to be okay, and that they're staying.",
+      "time": "I need them to take time off and be with me through the worst days.",
+      "acts": "I need them to handle the phone calls, the travel and the food.",
+      "gifts": "I'd love them to make something to remember that person by, like a framed photo.",
+      "touch": "I need them to hold me every time the grief hits."
+    },
+    "talk": "How do you grieve: out loud or in private?"
+  },
+  {
+    "id": "s06",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "You failed at something that mattered. You didn't get the job, the grade, the offer.",
+    "options": {
+      "words": "I need them to tell me this says nothing about my worth, and that they're proud I tried.",
+      "time": "I need them to take me out of the house to get my mind off it.",
+      "acts": "I need them to help with my next attempt: edit the résumé, run the practice with me.",
+      "gifts": "I'd love a small \"next time\" gift that shows they believe I'll try again.",
+      "touch": "I need them to just hold me for a while."
+    },
+    "talk": "Which failure still stings?"
+  },
+  {
+    "id": "s07",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "You're overwhelmed and you snap at them unfairly. You feel terrible, but you're too fried to explain.",
+    "options": {
+      "words": "I need them to tell me they know it was the stress talking.",
+      "time": "I need an hour alone, and then I need them to come and check on me.",
+      "acts": "I need them to take one thing off my list without asking which.",
+      "gifts": "I'd love them to put a coffee on my desk and leave me to it.",
+      "touch": "I need a squeeze of my shoulder as they walk past."
+    },
+    "talk": "What's your tell when you're about to hit your limit?"
+  },
+  {
+    "id": "s08",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "Your body has changed and you don't feel at home in it right now.",
+    "options": {
+      "words": "I need specific, sincere compliments from them that don't sound like reassurance.",
+      "time": "I need them to join me in what I'm doing to feel better: the walks, the cooking, the gym.",
+      "acts": "I need them to make the healthy routines easier for me without commenting on them.",
+      "gifts": "I'd love them to buy me something that fits and looks great on me now.",
+      "touch": "I need them to reach for me as often as they always have."
+    },
+    "talk": "When do you feel most at home in yourself?"
+  },
+  {
+    "id": "s09",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "Tomorrow is a huge day: an interview, a presentation, an exam.",
+    "options": {
+      "words": "I need a pep talk tonight and a good-luck message to wake up to.",
+      "time": "I need them to help me rehearse the night before.",
+      "acts": "I need them to handle breakfast, the drive and everything else around the day.",
+      "gifts": "I'd love a small lucky charm from them to keep in my pocket.",
+      "touch": "I need a long, tight hug at the door."
+    },
+    "talk": "Before something big, do you want hype or calm?"
+  },
+  {
+    "id": "s10",
+    "status": "active",
+    "added": "2026-12-22",
+    "give": true,
+    "text": "Your partner is spiraling over something that looks small to you. To them it's enormous. What do you do?",
+    "options": {
+      "words": "I'd tell them their feelings make sense, even if I'd feel differently.",
+      "time": "I'd stop what I'm doing and give them my full attention.",
+      "acts": "I'd solve the practical part of the problem so there's less to worry about.",
+      "gifts": "I'd bring them a little treat to lift the mood.",
+      "touch": "I'd pull them into my arms until they calm down."
+    },
+    "talk": "When have I brushed off something that mattered to you?"
+  },
+  {
+    "id": "s11",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "A friend betrayed your trust and you feel foolish for not seeing it coming.",
+    "options": {
+      "words": "I need them to tell me that trusting people is a good thing about me.",
+      "time": "I need them to let me talk it through as many times as I need.",
+      "acts": "I need them to help me write the message or set the boundary.",
+      "gifts": "I'd love them to plan a night with the friends who have earned my trust.",
+      "touch": "I need them to keep me close all evening."
+    },
+    "talk": "How do you decide who gets your trust?"
+  },
+  {
+    "id": "s12",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "You've been strong for everyone else for months. Tonight you have nothing left.",
+    "options": {
+      "words": "I need them to say, \"It's my turn to be the strong one.\"",
+      "time": "I need a whole weekend with them where nothing is asked of me.",
+      "acts": "I need them to take over everything for a while: the house, the plans, the people.",
+      "gifts": "I'd love them to book me a night away, just so I can rest.",
+      "touch": "I need them to hold me until I fall asleep."
+    },
+    "talk": "Who do you let take care of you?"
+  },
+  {
+    "id": "s13",
+    "status": "active",
+    "added": "2026-12-23",
+    "text": "You're caring for a sick relative, and it's taking everything you have.",
+    "options": {
+      "words": "I need them to tell me I'm doing a good job and that it's okay to be tired.",
+      "time": "I need them to come with me sometimes, so I'm not doing it alone.",
+      "acts": "I need them to run our home while I'm stretched thin.",
+      "gifts": "I'd love them to pack me a bag for the hospital days: snacks, a charger, a book.",
+      "touch": "I need them to hold me when I get home."
+    },
+    "talk": "How can I support you when someone else needs you?"
+  },
+  {
+    "id": "s14",
+    "status": "active",
+    "added": "2026-12-23",
+    "text": "You have a deadline, and you've been working late every night this week.",
+    "options": {
+      "words": "I need encouraging messages from them during the day.",
+      "time": "I need them to sit in the same room while I work, so I have company.",
+      "acts": "I need them to handle dinner and the chores until the deadline passes.",
+      "gifts": "I'd love them to keep me supplied with my favorite snacks and coffee.",
+      "touch": "I need a shoulder rub from them when I finally stop."
+    },
+    "talk": "What helps you most when you're under pressure?"
+  },
+  {
+    "id": "s15",
+    "status": "active",
+    "added": "2026-12-23",
+    "text": "You had a panic attack, or came close to one, and it frightened you.",
+    "options": {
+      "words": "I need them to tell me calmly that I'm safe and that it will pass.",
+      "time": "I need them to stay with me until it's completely over.",
+      "acts": "I need them to learn what helps me, and do it without being asked next time.",
+      "gifts": "I'd love them to put together a small kit of things that calm me down.",
+      "touch": "I need them to hold my hands and breathe slowly with me."
+    },
+    "talk": "What helps you feel safe when you're overwhelmed?"
+  },
+  {
+    "id": "s16",
+    "status": "active",
+    "added": "2026-12-23",
+    "text": "A friendship of yours is ending, and you're sadder than you expected.",
+    "options": {
+      "words": "I need them to tell me it's okay to grieve a friendship.",
+      "time": "I need them to listen while I talk about the good times and the bad.",
+      "acts": "I need them to help me fill the weekend so I'm not sitting alone with it.",
+      "gifts": "I'd love them to plan a dinner with friends who are still close to me.",
+      "touch": "I need them to keep an arm around me while I'm sad."
+    },
+    "talk": "Which friendships have shaped you the most?"
+  },
+  {
+    "id": "s17",
+    "status": "active",
+    "added": "2026-12-23",
+    "text": "You're waiting on medical test results and trying not to think about it.",
+    "options": {
+      "words": "I need them to tell me we'll face whatever it is together.",
+      "time": "I need them to come to the appointment with me.",
+      "acts": "I need them to deal with the calls and the paperwork.",
+      "gifts": "I'd love them to plan something nice for after the appointment, whatever the news.",
+      "touch": "I need them to hold my hand in the waiting room."
+    },
+    "talk": "How do you want me to be with you when you're scared?"
+  },
+  {
+    "id": "s18",
+    "status": "active",
+    "added": "2026-12-23",
+    "text": "It's the anniversary of a loss, and the day is heavier than you expected.",
+    "options": {
+      "words": "I need them to say the person's name and ask me about them.",
+      "time": "I need them to spend the day with me, doing whatever I feel like.",
+      "acts": "I need them to take care of the day's chores so I can just feel it.",
+      "gifts": "I'd love them to bring flowers or light a candle with me.",
+      "touch": "I need them to hold me when it hits."
+    },
+    "talk": "Who do you miss, and what would you want me to know about them?"
+  }
+]

@@ -1,0 +1,255 @@
+[
+  {
+    "id": "c01",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "The fight ended an hour ago and nobody won. You're in separate rooms and the house feels wrong. What would make you feel okay again?",
+    "options": {
+      "words": "I need them to say sorry for their part and tell me what they heard me say.",
+      "time": "I need them to come and find me and talk it through, however long it takes.",
+      "acts": "I need them to quietly fix the thing the fight was about.",
+      "gifts": "I'd love a peace offering, like my favorite drink made exactly right.",
+      "touch": "I need them to sit down beside me and lean in before we say anything."
+    },
+    "talk": "After a fight, do you need space first or closeness first?"
+  },
+  {
+    "id": "c02",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "It wasn't what they said, it was the tone. They spoke to you like a problem to be managed, and now they've realized it. What repairs it?",
+    "options": {
+      "words": "I need them to name it exactly: \"I talked down to you, and you didn't deserve that.\"",
+      "time": "I need us to have the conversation again, slowly, tonight.",
+      "acts": "I need to see them catch themselves and soften over the next week.",
+      "gifts": "I'd love a small apology gift that makes me laugh.",
+      "touch": "I need them to reach for my hand while they apologize."
+    },
+    "talk": "Which tone of voice hits you hardest, and who first used it on you?"
+  },
+  {
+    "id": "c03",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "You're having the same argument for the fifth time this year. It's clearly never going to be solved, only lived with. What makes it livable?",
+    "options": {
+      "words": "I need to hear that neither of us has to change for us to be okay.",
+      "time": "I need us to talk about it calmly at a planned time, when nobody is angry.",
+      "acts": "I need them to meet me partway with one real, visible change.",
+      "gifts": "I'd love us to turn it into a running joke, with a silly trophy that changes hands.",
+      "touch": "I need us to have the argument sitting side by side on the couch."
+    },
+    "talk": "What's our forever argument, and what is it really about underneath?"
+  },
+  {
+    "id": "c04",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "You said something cruel in the heat of the moment and you're ashamed. You've apologized. What would help you believe you're forgiven?",
+    "options": {
+      "words": "I need them to tell me they know that wasn't the real me.",
+      "time": "I need them to choose to spend the evening with me as usual.",
+      "acts": "I need a small kindness from them the next morning.",
+      "gifts": "I'd love to find a treat left out for me, with a heart drawn on it.",
+      "touch": "I need them to kiss my forehead or hold me like nothing has changed."
+    },
+    "talk": "How do you know when you've really been forgiven?"
+  },
+  {
+    "id": "c05",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "Something has bothered you for weeks and you're scared that raising it will start a fight. What would make it safe to begin?",
+    "options": {
+      "words": "I need them to promise up front that they'll listen and won't get defensive.",
+      "time": "I need an unrushed hour with them, with phones in another room.",
+      "acts": "I need to see them act on the first small thing I mention.",
+      "gifts": "I'd love them to set the scene with care: my favorite takeout, a candle.",
+      "touch": "I need them to hold my hands while I talk."
+    },
+    "talk": "Is there something you've been waiting for the right moment to bring up?"
+  },
+  {
+    "id": "c06",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "Mid-argument, your partner needs to cool off and heads for the door. You're someone who needs to resolve things now. What do you need from them?",
+    "options": {
+      "words": "I need them to say, \"I'm coming back. I love you. I need twenty minutes.\"",
+      "time": "I need them to give me a time they'll be back, and keep it.",
+      "acts": "I need them to come back with a suggestion, so I know they used the break for us.",
+      "gifts": "I'd love them to come back with coffee for both of us as a truce.",
+      "touch": "I need a squeeze of my hand before they walk out."
+    },
+    "talk": "In a fight, are you the one who chases or the one who retreats?"
+  },
+  {
+    "id": "c07",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "You were wrong. Fully, obviously wrong, and you both know it. What would make it easier to say so?",
+    "options": {
+      "words": "I need to hear that they're not keeping score and just want us back.",
+      "time": "I need them to stay nearby and be patient while I get there.",
+      "acts": "I need them to carry on with the day as normal, without punishing me.",
+      "gifts": "I'd love them to hand me my favorite snack and say nothing.",
+      "touch": "I need them to open their arms first."
+    },
+    "talk": "What makes apologizing hard for you?"
+  },
+  {
+    "id": "c08",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "You're arguing in the car on the way to dinner with friends. In ten minutes you both have to walk in smiling.",
+    "options": {
+      "words": "I need them to say, \"We're on the same team. We'll finish this later.\"",
+      "time": "I need us to arrive late so we can settle it properly first.",
+      "acts": "I need them to look after me inside: get my drink, bring me into conversations.",
+      "gifts": "I'd love them to stop for my favorite dessert on the way home as a truce.",
+      "touch": "I need them to take my hand as we walk in and keep holding it."
+    },
+    "talk": "Is it okay to go to bed, or to a party, still angry?"
+  },
+  {
+    "id": "c09",
+    "status": "active",
+    "added": "2026-12-22",
+    "give": true,
+    "text": "Your partner snaps at you over nothing. You can tell it isn't about you and something else is going on. What do you reach for?",
+    "options": {
+      "words": "I'd say, \"That didn't sound like you. What's really going on?\"",
+      "time": "I'd clear my evening and stay close until they're ready to talk.",
+      "acts": "I'd take everything off their plate tonight without commenting on it.",
+      "gifts": "I'd go and get their favorite comfort food and put it in front of them.",
+      "touch": "I'd hug them from behind and say nothing."
+    },
+    "talk": "When I'm short with you, what do you wish I'd say instead?"
+  },
+  {
+    "id": "c10",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "A joke they made at your expense landed badly in front of other people, and they didn't notice. Later you tell them.",
+    "options": {
+      "words": "I need them to say something kind about me in front of the same people next time.",
+      "time": "I need them to let me explain how it felt without rushing me.",
+      "acts": "I need to see them stop making that kind of joke.",
+      "gifts": "I'd love a thoughtful surprise that shows what they really think of me.",
+      "touch": "I need them to keep me close in public the next time we're out."
+    },
+    "talk": "Where's the line between teasing and hurting for you?"
+  },
+  {
+    "id": "c11",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "You've both been keeping score lately: who did more, who apologized last. You're tired of it. What resets it?",
+    "options": {
+      "words": "I need them to thank me out loud for the things they've stopped noticing.",
+      "time": "I need a whole day together with no tasks and no tallies.",
+      "acts": "I need them to do one of my regular jobs without announcing it.",
+      "gifts": "I'd love a small gift for no reason and no occasion.",
+      "touch": "I need more casual affection through the day, like a hand on my back or a kiss in passing."
+    },
+    "talk": "What do you do for us that you think goes unseen?"
+  },
+  {
+    "id": "c12",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "After a rough patch, things are finally better. But you're both being a little careful, a little polite. What makes it feel real again?",
+    "options": {
+      "words": "I need us to talk openly about what we each learned from it.",
+      "time": "I need a day away together to remember who we are.",
+      "acts": "I need them to keep doing what they promised, even now the pressure is off.",
+      "gifts": "I'd love something that marks our new chapter.",
+      "touch": "I need the easy, everyday affection to come back."
+    },
+    "talk": "What did our hardest stretch teach you about us?"
+  },
+  {
+    "id": "c13",
+    "status": "active",
+    "added": "2026-12-23",
+    "text": "You both went to bed angry. It's morning, and neither of you has said anything yet.",
+    "options": {
+      "words": "I need them to be the first to say, \"I don't want to fight. Can we start again?\"",
+      "time": "I need them to sit down for breakfast with me before the day starts.",
+      "acts": "I need them to make my coffee the way I like it, as a sign we're okay.",
+      "gifts": "I'd love to find a note from them on the kitchen counter.",
+      "touch": "I need them to roll over and hold me before we get up."
+    },
+    "talk": "What helps you make the first move after a fight?"
+  },
+  {
+    "id": "c14",
+    "status": "active",
+    "added": "2026-12-23",
+    "text": "They raised their voice at you. They've never done it before, and it shook you.",
+    "options": {
+      "words": "I need them to acknowledge that it scared me and promise to handle it differently.",
+      "time": "I need them to talk with me calmly about what happened, when we're both ready.",
+      "acts": "I need to see them walk away and calm down next time, before it gets that far.",
+      "gifts": "I'd want a sincere written apology, so I know they've thought about it.",
+      "touch": "I need them to ask before they touch me, and then hold me gently."
+    },
+    "talk": "What does feeling safe in an argument mean to you?"
+  },
+  {
+    "id": "c15",
+    "status": "active",
+    "added": "2026-12-23",
+    "text": "You disagree about something in front of friends, and it gets awkward.",
+    "options": {
+      "words": "I need them to say, later, that they're sorry for arguing in front of people.",
+      "time": "I need us to talk it through privately on the way home.",
+      "acts": "I need them to change the subject in the moment, to protect us both.",
+      "gifts": "I'd love them to buy us a drink afterward, as a truce.",
+      "touch": "I need them to put a hand on my knee under the table, so I know we're still fine."
+    },
+    "talk": "How should we handle disagreeing in front of other people?"
+  },
+  {
+    "id": "c16",
+    "status": "active",
+    "added": "2026-12-23",
+    "text": "They forgot something that was important to you: a date, a promise, an errand you were counting on.",
+    "options": {
+      "words": "I need a real apology that shows they understand why it mattered.",
+      "time": "I need them to make it up to me with an evening that's only about us.",
+      "acts": "I need them to set up reminders so it doesn't happen again.",
+      "gifts": "I'd love a thoughtful make-up gesture that shows they do remember what I like.",
+      "touch": "I need them to hug me and let me be upset for a minute."
+    },
+    "talk": "What's something small that matters to you more than I might realize?"
+  },
+  {
+    "id": "c17",
+    "status": "active",
+    "added": "2026-12-23",
+    "text": "You're in the middle of an argument and you start to cry.",
+    "options": {
+      "words": "I need them to stop arguing and ask what I'm feeling.",
+      "time": "I need them to pause the argument for as long as I need.",
+      "acts": "I need them to get me water and tissues and give me a minute.",
+      "gifts": "I'd love a small comfort from them later, like a cup of tea brought to me.",
+      "touch": "I need them to come over and hold me, even though we're still disagreeing."
+    },
+    "talk": "What do you need from me when you get emotional in an argument?"
+  },
+  {
+    "id": "c18",
+    "status": "active",
+    "added": "2026-12-23",
+    "text": "You've had a week of small disagreements about nothing. You're both irritable and tired of it.",
+    "options": {
+      "words": "I need them to say, \"I think we're both worn out. I'm on your side.\"",
+      "time": "I need a fun evening out with them to reset the mood.",
+      "acts": "I need them to take a few things off my plate so I'm less stretched.",
+      "gifts": "I'd love them to bring home a treat that says \"truce.\"",
+      "touch": "I need a long hug from them that lasts until we both relax."
+    },
+    "talk": "What is usually underneath it when we bicker?"
+  }
+]

@@ -1,0 +1,255 @@
+[
+  {
+    "id": "u01",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "You're offered a dream opportunity in another city. Taking it changes everything for both of you.",
+    "options": {
+      "words": "I need to hear that they're proud of me before we talk about logistics.",
+      "time": "I need a weekend away together to think it through.",
+      "acts": "I need them to look seriously into what the move would mean for their own life.",
+      "gifts": "I'd love a small token that says they're in, whatever I decide.",
+      "touch": "I need to be held while I panic about the decision."
+    },
+    "talk": "Whose career comes first, and how do we decide?"
+  },
+  {
+    "id": "u02",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "You're on different timelines about a big step: moving in, marriage, kids. You're the one who's ready sooner.",
+    "options": {
+      "words": "I need to hear that the hesitation is about timing and not about me, and why.",
+      "time": "I need an honest, unhurried talk that ends with real dates.",
+      "acts": "I need them to take one concrete step toward it.",
+      "gifts": "I'd love a symbol of where we're heading, to hold on to in the meantime.",
+      "touch": "I need to be close to them while we talk about the scary parts."
+    },
+    "talk": "What timeline are you carrying around in your head?"
+  },
+  {
+    "id": "u03",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "You're the one who needs more time before a big step, and you can feel their impatience.",
+    "options": {
+      "words": "I need to hear that there is no deadline.",
+      "time": "I need them to keep enjoying the present with me.",
+      "acts": "I need them to stop bringing it up and trust me to raise it when I'm ready.",
+      "gifts": "I'd love a small gesture that says there's no rush.",
+      "touch": "I need affection that doesn't have a question hidden inside it."
+    },
+    "talk": "What would you need in order to feel ready?"
+  },
+  {
+    "id": "u04",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "You're scared you'd be a bad parent because of how you were raised, or you're not sure you want kids at all.",
+    "options": {
+      "words": "I need them to tell me they've seen how I care for people, and that I'm not my parents.",
+      "time": "I need long, honest conversations with them about what we'd do differently.",
+      "acts": "I need them to read and learn about it with me, to show it matters to them too.",
+      "gifts": "I'd love a photo from them of me with a child in my life, caught being kind.",
+      "touch": "I need them to hold me while I say the scariest part out loud."
+    },
+    "talk": "What would you want to give a child that you didn't get?"
+  },
+  {
+    "id": "u05",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "You've changed a lot in the last few years. You worry they fell for an older version of you.",
+    "options": {
+      "words": "I need to hear that they like who I'm becoming.",
+      "time": "I need them to be curious about the new me: my new interests, my new opinions.",
+      "acts": "I need them to adjust our routines to fit who I am now.",
+      "gifts": "I'd love a present that suits the person I am today, not who I was three years ago.",
+      "touch": "I need the same easy closeness between us as before."
+    },
+    "talk": "How have I changed since we met? How have you?"
+  },
+  {
+    "id": "u06",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "You want to leave something stable to try something uncertain.",
+    "options": {
+      "words": "I need to hear them say they would bet on me.",
+      "time": "I need them to spend evenings planning it with me.",
+      "acts": "I need them to cover more of our costs for a while to give me runway.",
+      "gifts": "I'd love them to buy the first piece of equipment for it.",
+      "touch": "I need their arms around me at 2 a.m. when the doubt arrives."
+    },
+    "talk": "Which risk do you regret not taking?"
+  },
+  {
+    "id": "u07",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "You picture your life in ten years and realize you've never asked whether theirs looks the same.",
+    "options": {
+      "words": "I need to hear them describe a future that clearly has me in it.",
+      "time": "I need a dreaming date with maps and lists and no practicality allowed.",
+      "acts": "I need them to open a savings pot for the thing we both want.",
+      "gifts": "I'd love a picture of the place we talk about, framed on our wall.",
+      "touch": "I need us lying in the dark, tangled up, talking about it."
+    },
+    "talk": "Describe an ordinary Tuesday ten years from now."
+  },
+  {
+    "id": "u08",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "You differ on faith, politics, or values in a way that didn't matter at first and now does.",
+    "options": {
+      "words": "I need to hear that they respect how I see it, even though they don't share it.",
+      "time": "I need conversations where we each explain why, without debating.",
+      "acts": "I need them to show up for what matters to me, like the service or the event.",
+      "gifts": "I'd love them to give me something that honors my belief, even though it isn't theirs.",
+      "touch": "I need them to stay physically close after the hard conversations."
+    },
+    "talk": "Which of your beliefs do you need me to respect, even if I never share it?"
+  },
+  {
+    "id": "u09",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "As your lives merge, you're afraid of losing your independence: your own money, friends, identity.",
+    "options": {
+      "words": "I need to hear that they want a whole person, not half of one.",
+      "time": "I need them to encourage my separate time, and to keep some of their own.",
+      "acts": "I need them to support the practical setups that keep me independent, like my own account.",
+      "gifts": "I'd love a gift for the hobby or passion that is only mine.",
+      "touch": "I need affection that is offered and never demanded."
+    },
+    "talk": "Which part of your independence would be hardest to give up?"
+  },
+  {
+    "id": "u10",
+    "status": "active",
+    "added": "2026-12-22",
+    "give": true,
+    "text": "Your partner confesses they feel behind in life compared with their peers.",
+    "options": {
+      "words": "I'd tell them what I see in them that no timeline can measure.",
+      "time": "I'd take them to a long dinner and help them think through what they really want.",
+      "acts": "I'd help with one concrete step, like the application or the plan.",
+      "gifts": "I'd pay toward their goal: the course or the tool they need.",
+      "touch": "I'd pull them close and let them be sad about it first."
+    },
+    "talk": "Where do you feel behind, and by whose clock?"
+  },
+  {
+    "id": "u11",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "Sometimes you think about death, theirs or yours, and it frightens you how much you have to lose.",
+    "options": {
+      "words": "I need to know they think about losing me too.",
+      "time": "I need them to treat our ordinary days as the important ones.",
+      "acts": "I need them to look after their health and sort out the practical paperwork.",
+      "gifts": "I want things that will last, like printed photos and handwritten letters.",
+      "touch": "I need to be held a little tighter that night."
+    },
+    "talk": "What do you want us to have done by the time we're old?"
+  },
+  {
+    "id": "u12",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "You want different things from the next few years: one of you roots, the other adventure. What would make you feel heard?",
+    "options": {
+      "words": "I need to hear that my idea of a good life is as valid as theirs.",
+      "time": "I need them to try living my way for a month, and I'll try theirs.",
+      "acts": "I need them to draft a plan that has room for what we both want.",
+      "gifts": "I'd love a small peace offering that points toward my side of it.",
+      "touch": "I need us to stay affectionate while we haven't settled it."
+    },
+    "talk": "Roots or wings: which are you, and has it changed?"
+  },
+  {
+    "id": "u13",
+    "status": "active",
+    "added": "2026-12-23",
+    "text": "You're thinking about going back to school or changing careers, and you're scared it's too late.",
+    "options": {
+      "words": "I need them to tell me it isn't too late and that they believe I can do it.",
+      "time": "I need them to sit with me and look through the options.",
+      "acts": "I need them to take on more at home so I have time to study.",
+      "gifts": "I'd love them to buy me the first book or pay for the first class.",
+      "touch": "I need a long hug from them when I doubt myself."
+    },
+    "talk": "What would you do if you could start again?"
+  },
+  {
+    "id": "u14",
+    "status": "active",
+    "added": "2026-12-23",
+    "text": "You're talking about getting a pet, and you want it more than they do.",
+    "options": {
+      "words": "I need them to tell me honestly what worries them about it.",
+      "time": "I need us to visit a shelter together, just to look.",
+      "acts": "I need them to agree on how we'd share the work.",
+      "gifts": "I'd love them to surprise me with a collar or a bowl as their way of saying yes.",
+      "touch": "I need them to cuddle up with me and imagine it."
+    },
+    "talk": "What would a pet add to our life?"
+  },
+  {
+    "id": "u15",
+    "status": "active",
+    "added": "2026-12-23",
+    "text": "You disagree about where to live in the long run: near your family, near theirs, or somewhere new.",
+    "options": {
+      "words": "I need to hear that where I feel at home matters to them.",
+      "time": "I need us to visit the places together before we decide.",
+      "acts": "I need them to look into jobs and housing in the place I prefer.",
+      "gifts": "I'd love something from my hometown in our home, wherever we end up.",
+      "touch": "I need them to hold me when I'm homesick."
+    },
+    "talk": "Where do you feel most at home, and why?"
+  },
+  {
+    "id": "u16",
+    "status": "active",
+    "added": "2026-12-23",
+    "text": "You're about to have a big birthday, and you feel strange about getting older.",
+    "options": {
+      "words": "I need them to tell me what they love about who I am now.",
+      "time": "I need them to plan a day around the things I love.",
+      "acts": "I need them to organize the celebration so I don't have to.",
+      "gifts": "I'd love a gift that looks back on our years together, like a photo book.",
+      "touch": "I need them to hold me and tell me they still want me."
+    },
+    "talk": "What are you looking forward to in the next ten years?"
+  },
+  {
+    "id": "u17",
+    "status": "active",
+    "added": "2026-12-23",
+    "text": "You want to take a big trip or a break from work together, and they keep saying \"one day.\"",
+    "options": {
+      "words": "I need them to say yes, and mean it, and name a year.",
+      "time": "I need us to spend an evening planning it properly.",
+      "acts": "I need them to open a savings account for it and set up a monthly transfer.",
+      "gifts": "I'd love them to buy a guidebook or a map and put it on the fridge.",
+      "touch": "I need us to dream about it together, curled up on the couch."
+    },
+    "talk": "What do you not want to keep putting off?"
+  },
+  {
+    "id": "u18",
+    "status": "active",
+    "added": "2026-12-23",
+    "text": "You're happy with how things are, and they want to talk about the next step.",
+    "options": {
+      "words": "I need to hear that being content right now doesn't mean I love them less.",
+      "time": "I need them to give me time to think before we talk about it again.",
+      "acts": "I need them to write down what the next step would change, so I can see it.",
+      "gifts": "I'd love a small gesture from them that celebrates what we already have.",
+      "touch": "I need them to stay affectionate with me while I think it over."
+    },
+    "talk": "What do you love about us exactly as we are?"
+  }
+]

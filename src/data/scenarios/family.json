@@ -1,0 +1,255 @@
+[
+  {
+    "id": "f01",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "Your partner's parent makes a pointed comment about you at dinner. Your partner says nothing in the moment.",
+    "options": {
+      "words": "I need them to say, \"I should have spoken up. Next time I will, in front of them.\"",
+      "time": "I need them to leave early with me and spend the evening making it right.",
+      "acts": "I need them to call their parent the next day and set a boundary.",
+      "gifts": "I'd love a small \"you survived my family\" treat that makes me laugh.",
+      "touch": "I need them to take my hand under the table the moment it happens."
+    },
+    "talk": "When should a partner step in with their own family?"
+  },
+  {
+    "id": "f02",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "You're spending the holidays with their family again, and you miss your own.",
+    "options": {
+      "words": "I need them to say out loud what I'm giving up to be here.",
+      "time": "I need a long call with my family built into the day, with them joining in.",
+      "acts": "I need them to arrange next year at my family's, before I have to ask.",
+      "gifts": "I'd love them to bring one of my family's traditions along, like a dish or an ornament.",
+      "touch": "I need them to stay physically near me in that house."
+    },
+    "talk": "Which of your family's traditions do you want to keep forever?"
+  },
+  {
+    "id": "f03",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "Your family doesn't fully approve of your partner, and you feel caught in the middle.",
+    "options": {
+      "words": "I need to hear that they won't make me choose between them and my family.",
+      "time": "I need them to keep coming to family events with me, patiently.",
+      "acts": "I need them to make an effort with my family: learn the names, help in the kitchen.",
+      "gifts": "I'd love them to bring a thoughtful gift for my family each time we visit.",
+      "touch": "I need their hand in mine when the room gets tense."
+    },
+    "talk": "Whose opinion of us matters most to you, if you're honest?"
+  },
+  {
+    "id": "f04",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "Your closest friend and your partner just don't click.",
+    "options": {
+      "words": "I need to hear that my friend matters to them because my friend matters to me.",
+      "time": "I need them to try again with a relaxed hangout, the three of us.",
+      "acts": "I need them to make it easy for me to see my friend, without guilt.",
+      "gifts": "I'd love them to remember my friend's birthday and pick out a present.",
+      "touch": "I need them to greet my friend warmly, with a real hug, for my sake."
+    },
+    "talk": "Which of your friends knows you best?"
+  },
+  {
+    "id": "f05",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "A parent of yours is getting older and needs more of you. You feel guilt and exhaustion pulling in both directions.",
+    "options": {
+      "words": "I need to be told that I'm doing right by my parent.",
+      "time": "I need them to come with me on the visits.",
+      "acts": "I need them to take over the paperwork and the driving.",
+      "gifts": "I'd love them to make or buy small things that brighten my parent's days.",
+      "touch": "I need to be held after the hard visits."
+    },
+    "talk": "What do you fear most about your parents getting older?"
+  },
+  {
+    "id": "f06",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "You've lost touch with friends since being in this relationship, and you miss them.",
+    "options": {
+      "words": "I need to hear that they want me to have a full life outside of us.",
+      "time": "I need them to help me rebuild it, by hosting with me and coming along.",
+      "acts": "I need them to cover things at home so I can go out without guilt.",
+      "gifts": "I'd love them to buy two tickets to something and tell me to take a friend.",
+      "touch": "I need a warm welcome and a hug when I get home."
+    },
+    "talk": "Which friendship do you miss?"
+  },
+  {
+    "id": "f07",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "Their family is loud and close. Yours is reserved. At their gatherings you feel like you're doing it wrong.",
+    "options": {
+      "words": "I need them to tell me I don't have to be like their family, and that they like me as I am.",
+      "time": "I need them to step outside with me for breaks.",
+      "acts": "I need them to answer the awkward questions for me and give me a job to do.",
+      "gifts": "I'd love to find they've told their family my favorites, so my drink is already waiting.",
+      "touch": "I need their arm around me so everyone can see I'm with them."
+    },
+    "talk": "How loud was love in your family?"
+  },
+  {
+    "id": "f08",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "You're in a conflict with a sibling or parent, and your partner has opinions about it.",
+    "options": {
+      "words": "I need to hear that they'll back me whatever I decide.",
+      "time": "I need them to listen to the whole story again without sighing.",
+      "acts": "I need them to help me write the message or rehearse the call.",
+      "gifts": "I'd love them to have something nice planned for right after the hard conversation.",
+      "touch": "I need them sitting right beside me during the call."
+    },
+    "talk": "What unfinished business do you have with your family?"
+  },
+  {
+    "id": "f09",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "Your partner's friends share years of inside jokes. At their party you're on the edge of the circle.",
+    "options": {
+      "words": "I need them to brag about me to the group and bring me into the stories.",
+      "time": "I need them to stay beside me and not drift off.",
+      "acts": "I need them to introduce me properly and find me someone I'll get on with.",
+      "gifts": "I'd love a thank-you stop for food on the way home, my choice.",
+      "touch": "I need their hand on my waist through the evening."
+    },
+    "talk": "When do you feel like an outsider?"
+  },
+  {
+    "id": "f10",
+    "status": "active",
+    "added": "2026-12-22",
+    "give": true,
+    "text": "Your partner comes home shaken after a painful call with a parent.",
+    "options": {
+      "words": "I'd tell them that what their parent said isn't true, and why.",
+      "time": "I'd cancel our evening plans and let them talk, or not talk.",
+      "acts": "I'd make food, run a bath and handle everything else.",
+      "gifts": "I'd bring out the thing that always cheers them up.",
+      "touch": "I'd hold them at the door before they've even put their bag down."
+    },
+    "talk": "What do you need from me after a hard family moment?"
+  },
+  {
+    "id": "f11",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "An event on their side of the family clashes with something important to you.",
+    "options": {
+      "words": "I need to hear that my event matters as much as theirs.",
+      "time": "I need them to split the day so both events get their full attention.",
+      "acts": "I need them to make the awkward call to their family themselves.",
+      "gifts": "I'd love them to plan a do-over of the thing I missed.",
+      "touch": "I need them to find me afterward for a long, grateful hug."
+    },
+    "talk": "How do we decide whose thing wins when both matter?"
+  },
+  {
+    "id": "f12",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "A friend's relationship just ended badly, and it has you quietly wondering about your own.",
+    "options": {
+      "words": "I need them to tell me we're okay, and invite me to ask anything.",
+      "time": "I need a long evening talking about what we want to protect in us.",
+      "acts": "I need them to restart one of the small things we had let slip.",
+      "gifts": "I'd love a small token that says they're still choosing me.",
+      "touch": "I need a longer hug than usual that night."
+    },
+    "talk": "What do you think makes couples last?"
+  },
+  {
+    "id": "f13",
+    "status": "active",
+    "added": "2026-12-23",
+    "text": "Your parents are coming to stay for a week, and you're nervous about how it will go.",
+    "options": {
+      "words": "I need them to tell me they're on my side whatever happens.",
+      "time": "I need an hour alone with them each evening while my parents are here.",
+      "acts": "I need them to help get the house ready and share the hosting.",
+      "gifts": "I'd love them to pick up something my parents will like.",
+      "touch": "I need them to squeeze my hand when things get tense."
+    },
+    "talk": "What do you need from me when your family visits?"
+  },
+  {
+    "id": "f14",
+    "status": "active",
+    "added": "2026-12-23",
+    "text": "A friend of theirs said something dismissive about you, and they laughed along.",
+    "options": {
+      "words": "I need them to tell me they were wrong to laugh, and to say so to their friend.",
+      "time": "I need them to hear how it felt, without defending their friend.",
+      "acts": "I need them to speak up the next time it happens.",
+      "gifts": "I'd want a thoughtful gesture that shows they've taken it seriously.",
+      "touch": "I need them to stand close to me the next time we see that friend."
+    },
+    "talk": "How should we handle it when our friends are unkind to one of us?"
+  },
+  {
+    "id": "f15",
+    "status": "active",
+    "added": "2026-12-23",
+    "text": "You've been invited to their work event, and you don't know anyone there.",
+    "options": {
+      "words": "I need them to introduce me proudly and say something nice about me.",
+      "time": "I need them to stay with me for the first half hour at least.",
+      "acts": "I need them to tell me who's who beforehand, so I'm prepared.",
+      "gifts": "I'd love them to get me a drink and find us a quiet corner halfway through.",
+      "touch": "I need them to hold my hand when we walk in."
+    },
+    "talk": "What helps you feel comfortable in a room full of strangers?"
+  },
+  {
+    "id": "f16",
+    "status": "active",
+    "added": "2026-12-23",
+    "text": "Your families celebrate the holidays very differently, and you can't do both.",
+    "options": {
+      "words": "I need to hear that my family's way matters to them.",
+      "time": "I need us to spend real time with my side, not a rushed visit.",
+      "acts": "I need them to help plan a fair schedule and stick to it.",
+      "gifts": "I'd love them to bring something from my family's tradition into our home.",
+      "touch": "I need them to stay close to me when I'm missing my family."
+    },
+    "talk": "Which part of the holidays could you not give up?"
+  },
+  {
+    "id": "f17",
+    "status": "active",
+    "added": "2026-12-23",
+    "text": "One of their relatives keeps asking when you're getting married or having kids.",
+    "options": {
+      "words": "I need them to answer for us, firmly and kindly.",
+      "time": "I need us to agree beforehand on what we'll say.",
+      "acts": "I need them to talk to that relative privately and ask them to stop.",
+      "gifts": "I'd love a treat from them afterward for putting up with it.",
+      "touch": "I need them to put an arm around me when the question comes."
+    },
+    "talk": "Which questions from family do you dread?"
+  },
+  {
+    "id": "f18",
+    "status": "active",
+    "added": "2026-12-23",
+    "text": "They've made a new friend and they're spending a lot of time together. You feel a bit left out.",
+    "options": {
+      "words": "I need them to tell me I'm still their favorite person.",
+      "time": "I need them to keep our regular time together, whatever else is on.",
+      "acts": "I need them to invite me along sometimes.",
+      "gifts": "I'd love them to bring me back something small from a day out with their friend.",
+      "touch": "I need a long hug from them when they get home."
+    },
+    "talk": "How much time with friends feels right to you?"
+  }
+]

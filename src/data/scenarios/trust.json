@@ -1,0 +1,255 @@
+[
+  {
+    "id": "t01",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "Your partner has been texting someone a lot lately and smiling at their phone. You believe it's innocent. It bothers you anyway.",
+    "options": {
+      "words": "I need them to tell me who they're texting before I have to ask.",
+      "time": "I need both phones put away when it's our time together.",
+      "acts": "I need them to change the habit without making me feel paranoid for asking.",
+      "gifts": "I'd love a small sign that I'm still the one they think about during the day.",
+      "touch": "I need them to put the phone down and pull me close."
+    },
+    "talk": "What makes you feel like a priority?"
+  },
+  {
+    "id": "t02",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "An ex of theirs resurfaces: a friendly message, a like, an invitation.",
+    "options": {
+      "words": "I need them to show me the messages. Being open is the whole point.",
+      "time": "I need us to talk through what contact is okay, and decide it together.",
+      "acts": "I need them to set a clear boundary with the ex, and let me see that it's done.",
+      "gifts": "I'd love a visible sign of us somewhere public, like a photo of the two of us.",
+      "touch": "I need extra affection, with no need to explain why."
+    },
+    "talk": "Which boundary with exes matters to you?"
+  },
+  {
+    "id": "t03",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "You were cheated on in a past relationship. Your partner comes home late with a perfectly good reason, and your mind goes there anyway.",
+    "options": {
+      "words": "I need to hear that my fear makes sense to them, and that they'll always tell me where they are.",
+      "time": "I need them to stay up and talk with me until the fear settles.",
+      "acts": "I need them to text me next time, before I have to wonder.",
+      "gifts": "I'd love them to walk in with something they picked up for me on the way.",
+      "touch": "I need them to hold me until the old fear passes."
+    },
+    "talk": "What from a past relationship still follows you into this one?"
+  },
+  {
+    "id": "t04",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "You feel less attractive or interesting than the people your partner spends their days around.",
+    "options": {
+      "words": "I need to hear specific things they see in me.",
+      "time": "I need them to bring me into that part of their life and introduce me.",
+      "acts": "I need to be chosen in small, visible ways, again and again.",
+      "gifts": "I'd love something that shows I was on their mind all day.",
+      "touch": "I need to feel wanted in a way that can't be faked."
+    },
+    "talk": "When do you feel most chosen?"
+  },
+  {
+    "id": "t05",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "You told your partner something in confidence, and it slipped out to a friend of theirs.",
+    "options": {
+      "words": "I need a complete apology with no excuses attached.",
+      "time": "I need a real conversation about what private means to each of us.",
+      "acts": "I need them to go back to the friend and put it right.",
+      "gifts": "I'd want a thoughtful gesture that shows they understand how serious it was.",
+      "touch": "I need them to ask first, and then stay close while I'm still upset."
+    },
+    "talk": "What should stay only between us?"
+  },
+  {
+    "id": "t06",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "You're long-distance for a stretch: different cities, for months.",
+    "options": {
+      "words": "I need a good-morning and a good-night message every day.",
+      "time": "I need video dates in the calendar that never get moved.",
+      "acts": "I need them to book the trip and come to me.",
+      "gifts": "I'd love letters and small packages in the mail.",
+      "touch": "I'd sleep in their shirt and count the days until the hug at the airport."
+    },
+    "talk": "What would be hardest for you about distance?"
+  },
+  {
+    "id": "t07",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "Someone gave your partner a lot of attention at a party, and they seemed to enjoy it.",
+    "options": {
+      "words": "I need them to admit they noticed it too, and tell me I'm the one.",
+      "time": "I need them to spend the rest of the night at my side.",
+      "acts": "I need them to introduce me straight away next time.",
+      "gifts": "I'd love a silly romantic gesture on the way home.",
+      "touch": "I need them to come over and kiss me where people can see."
+    },
+    "talk": "What counts as crossing a line for you?"
+  },
+  {
+    "id": "t08",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "It feels like you're the more invested one right now. You text first, plan first, say \"I love you\" first.",
+    "options": {
+      "words": "I need them to say \"I love you\" first sometimes, and tell me why.",
+      "time": "I need them to plan our next few dates.",
+      "acts": "I need them to take the lead on something I usually have to push for.",
+      "gifts": "I'd love a surprise from them for no reason at all.",
+      "touch": "I need them to reach for me first."
+    },
+    "talk": "Do you feel like we love each other evenly?"
+  },
+  {
+    "id": "t09",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "You've kept a part of yourself hidden, an insecurity or a piece of your past, because you're not sure they'd look at you the same way.",
+    "options": {
+      "words": "I need to hear that nothing I could tell them would make them leave.",
+      "time": "I need unhurried time with them, with no pressure to fill the silence.",
+      "acts": "I need them to go first and tell me something vulnerable of their own.",
+      "gifts": "I'd love them to give me a notebook for the things I'm not ready to say out loud.",
+      "touch": "I could tell them if their arms were around me."
+    },
+    "talk": "Which part of you do you think is hardest to love?"
+  },
+  {
+    "id": "t10",
+    "status": "active",
+    "added": "2026-12-22",
+    "give": true,
+    "text": "Your partner admits they've been feeling insecure about where they stand with you.",
+    "options": {
+      "words": "I'd tell them exactly where they stand with me, in detail.",
+      "time": "I'd clear my schedule and give them my undivided weekend.",
+      "acts": "I'd change the behavior that made them wonder.",
+      "gifts": "I'd give them something lasting that says it for me.",
+      "touch": "I'd hold them and not be the first to let go."
+    },
+    "talk": "What makes you doubt us, even for a second?"
+  },
+  {
+    "id": "t11",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "You're telling them about your day and they're looking at their phone.",
+    "options": {
+      "words": "I need them to say sorry and ask me to start again.",
+      "time": "I need them to put the phone in another room for the evening.",
+      "acts": "I need them to agree to a no-phones rule at dinner, and stick to it.",
+      "gifts": "I'd love them to buy an alarm clock so both phones can stay out of the bedroom.",
+      "touch": "I need them to put the phone down and pull my feet into their lap."
+    },
+    "talk": "When do you feel like you're competing with a screen?"
+  },
+  {
+    "id": "t12",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "You've forgiven them for something big. Mostly. Some days it comes back.",
+    "options": {
+      "words": "I need patience from them when I bring it up again.",
+      "time": "I need regular check-ins about how the healing is going.",
+      "acts": "I need steady, open behavior from them for as long as it takes.",
+      "gifts": "I'd love something that stands for our fresh start, to look at on the bad days.",
+      "touch": "I need to feel reassured by their touch when the memory comes back."
+    },
+    "talk": "What does rebuilding trust actually look like to you?"
+  },
+  {
+    "id": "t13",
+    "status": "active",
+    "added": "2026-12-23",
+    "text": "They've been working late a lot, and you've started to feel like you come second.",
+    "options": {
+      "words": "I need them to tell me I matter more than the job, and that this is temporary.",
+      "time": "I need one evening a week that work can't touch.",
+      "acts": "I need them to set a time to stop working, and keep to it.",
+      "gifts": "I'd love them to send lunch or a note to me on a night they're working late.",
+      "touch": "I need them to wake me with a hug when they get in."
+    },
+    "talk": "When do you feel like you come first?"
+  },
+  {
+    "id": "t14",
+    "status": "active",
+    "added": "2026-12-23",
+    "text": "They told a small lie to avoid an argument, and you found out.",
+    "options": {
+      "words": "I need them to admit it plainly and promise to tell me the truth, even when it's awkward.",
+      "time": "I need us to talk about why lying felt easier than telling me.",
+      "acts": "I need to see them be honest with me about small things from now on.",
+      "gifts": "I'd want an honest letter from them, not a present.",
+      "touch": "I need them to stay close to me while we talk about it."
+    },
+    "talk": "When is it tempting to hide something from me?"
+  },
+  {
+    "id": "t15",
+    "status": "active",
+    "added": "2026-12-23",
+    "text": "You saw their phone light up with a message, and they quickly turned it over.",
+    "options": {
+      "words": "I need them to tell me what it was without me having to ask.",
+      "time": "I need us to talk honestly about privacy and what feels fair to us both.",
+      "acts": "I need them to be open with their phone around me, without being asked.",
+      "gifts": "I'd love it if the secret turned out to be a surprise they were planning for me.",
+      "touch": "I need them to put the phone down and hold me."
+    },
+    "talk": "What's the difference between privacy and secrecy for you?"
+  },
+  {
+    "id": "t16",
+    "status": "active",
+    "added": "2026-12-23",
+    "text": "You're meeting their close friends for the first time, including someone they used to date.",
+    "options": {
+      "words": "I need them to tell me beforehand that I have nothing to worry about.",
+      "time": "I need them to stay near me through the evening.",
+      "acts": "I need them to introduce me to everyone, clearly, as their partner.",
+      "gifts": "I'd love them to plan something for just the two of us afterward.",
+      "touch": "I need their hand in mine when we meet the ex."
+    },
+    "talk": "What would make you feel secure around my past?"
+  },
+  {
+    "id": "t17",
+    "status": "active",
+    "added": "2026-12-23",
+    "text": "They made a big decision without talking to you first.",
+    "options": {
+      "words": "I need them to say sorry and tell me they'll ask me next time.",
+      "time": "I need us to sit down and go through the decision together now.",
+      "acts": "I need them to involve me in the next steps.",
+      "gifts": "I'd want a gesture that shows they understand they left me out.",
+      "touch": "I need them to take my hands and look at me while they explain."
+    },
+    "talk": "Which decisions should we always make together?"
+  },
+  {
+    "id": "t18",
+    "status": "active",
+    "added": "2026-12-23",
+    "text": "You shared something you were embarrassed about, and they teased you a little.",
+    "options": {
+      "words": "I need them to tell me they're sorry, and that I can trust them with it.",
+      "time": "I need them to listen to the whole story again, seriously this time.",
+      "acts": "I need them to never bring it up as a joke again.",
+      "gifts": "I'd love a kind note from them telling me it changes nothing.",
+      "touch": "I need them to hold me and tell me it's safe with them."
+    },
+    "talk": "What makes it easy or hard to be vulnerable with me?"
+  }
+]

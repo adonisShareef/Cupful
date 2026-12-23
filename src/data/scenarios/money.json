@@ -1,0 +1,255 @@
+[
+  {
+    "id": "m01",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "You now earn noticeably less than your partner, and it's started to change how you feel about paying for things.",
+    "options": {
+      "words": "I need to hear that what I bring to us isn't measured in salary.",
+      "time": "I need us to sit down for one honest, kind talk about money.",
+      "acts": "I need them to set up a split that's fair for our incomes, and then not mention it again.",
+      "gifts": "I'd love them to treat me sometimes without making it a big deal.",
+      "touch": "I need their hand on my knee while we go through the numbers."
+    },
+    "talk": "What did money mean in the home you grew up in: safety, stress, or status?"
+  },
+  {
+    "id": "m02",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "You made a money mistake: a bad purchase, a missed bill, a debt you hid for a while. Now you have to tell them.",
+    "options": {
+      "words": "I need them to say, \"Thank you for telling me. I'm not angry. I'm with you.\"",
+      "time": "I need them to sit with me and go through all of it, start to finish.",
+      "acts": "I need them to help me build a plan to fix it.",
+      "gifts": "I'd love us to mark the day it's sorted with a small celebration dinner.",
+      "touch": "I need them to hold my hand the whole time I'm telling them."
+    },
+    "talk": "What's your biggest fear about money?"
+  },
+  {
+    "id": "m03",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "One of you saves and the other spends, and a big purchase has you at odds. You feel unheard.",
+    "options": {
+      "words": "I need them to ask what this purchase means to me, and really listen.",
+      "time": "I need a proper sit-down where we each explain our reasoning.",
+      "acts": "I need them to research a compromise and bring me options.",
+      "gifts": "I'd love them to surprise me with a version of what I wanted that fits the budget.",
+      "touch": "I need them to stay affectionate with me while we disagree."
+    },
+    "talk": "Are you a saver or a spender, and who taught you that?"
+  },
+  {
+    "id": "m04",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "You lose your job without warning.",
+    "options": {
+      "words": "I need them to say they believe in me, before I can believe it myself.",
+      "time": "I need them to stay close for the first few days so I'm not alone with it.",
+      "acts": "I need them to quietly rework our budget and cover the gap.",
+      "gifts": "I'd love them to keep small treats in my life so I don't feel like a burden.",
+      "touch": "I need them close to me at night, when the worry is loudest."
+    },
+    "talk": "How much of your sense of worth is tied to your work?"
+  },
+  {
+    "id": "m05",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "Someone in your family asks you for a significant loan. You want to help, and you're nervous about how your partner will react.",
+    "options": {
+      "words": "I need to hear, \"They're your family. Let's work out what we can do.\"",
+      "time": "I need them to hear the whole backstory before giving an opinion.",
+      "acts": "I need them to help me set an amount and terms that protect us both.",
+      "gifts": "I'd love them to offer to chip in from their own money.",
+      "touch": "I need them sitting beside me when I make the difficult call."
+    },
+    "talk": "What do we owe our families financially, if anything?"
+  },
+  {
+    "id": "m06",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "You've been saving toward a shared goal for a year. It's slow, and you're starting to lose heart.",
+    "options": {
+      "words": "I need them to say how much they appreciate what I've given up.",
+      "time": "I need free dates with them, like picnics and long walks, so saving doesn't mean missing each other.",
+      "acts": "I need to see them find a way to save or earn a bit more too.",
+      "gifts": "I'd love a small symbol of the goal, like a keychain for the future front door.",
+      "touch": "I need cheap nights in, curled up together."
+    },
+    "talk": "What's the feeling we're really saving for?"
+  },
+  {
+    "id": "m07",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "Your partner wants to take a financial risk for a dream: a business, a degree, a leap. You're scared and they can tell. What would help you get on board?",
+    "options": {
+      "words": "I need to hear that my security matters to them as much as their dream.",
+      "time": "I need us to go through the numbers together over several evenings.",
+      "acts": "I need them to write a concrete backup plan and show it to me.",
+      "gifts": "I'd love them to set aside a safety fund in my name first.",
+      "touch": "I need them to stay physically close while I say what scares me."
+    },
+    "talk": "What dream would you chase if money weren't a factor?"
+  },
+  {
+    "id": "m08",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "It's your birthday, and money is tight this year.",
+    "options": {
+      "words": "I'd love a long letter about what this year with me has meant.",
+      "time": "I'd love a whole day planned around me that costs nothing.",
+      "acts": "I'd love them to cook my favorite meal and do all the cleaning up.",
+      "gifts": "I'd love something small but thoughtful, wrapped with care.",
+      "touch": "I'd love a slow morning in bed together."
+    },
+    "talk": "What's the best gift you've ever been given, and why?"
+  },
+  {
+    "id": "m09",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "You've been covering more of the costs for a while and resentment is creeping in. You don't want to feel this way.",
+    "options": {
+      "words": "I need them to notice it without being told, and thank me specifically.",
+      "time": "I need a regular money check-in with them, so I never have to bring it up cold.",
+      "acts": "I need them to take on more of the unpaid work to balance things out.",
+      "gifts": "I'd love them to save up and pay for something I'd never expect.",
+      "touch": "I need them to show their gratitude with affection, not only with words."
+    },
+    "talk": "Where do things feel uneven between us right now?"
+  },
+  {
+    "id": "m10",
+    "status": "active",
+    "added": "2026-12-22",
+    "give": true,
+    "text": "Your partner is embarrassed that they can't afford to keep up with you and your friends.",
+    "options": {
+      "words": "I'd tell them I'd rather be broke with them than rich with anyone else.",
+      "time": "I'd plan things for the two of us that cost nothing.",
+      "acts": "I'd quietly steer group plans toward things everyone can afford.",
+      "gifts": "I'd pay for them sometimes, discreetly, so it never becomes a scene.",
+      "touch": "I'd keep them close to me in the group so they never feel left out."
+    },
+    "talk": "Have you ever felt out of place because of money?"
+  },
+  {
+    "id": "m11",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "A windfall lands in your lap. You'd like to be a little reckless with some of it. Your partner has a sensible plan.",
+    "options": {
+      "words": "I need them to tell me I've earned some fun and they like seeing me enjoy things.",
+      "time": "I need them to agree to spend part of it on an experience together.",
+      "acts": "I need them to build a plan that includes a guilt-free share for each of us.",
+      "gifts": "I'd love them to insist I finally buy the thing I've wanted for years.",
+      "touch": "I'd love them to dance me around the kitchen before any spreadsheet gets opened."
+    },
+    "talk": "What would you do with money you didn't have to be sensible about?"
+  },
+  {
+    "id": "m12",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "You disagree about how much to spend on holiday gifts for each other's families.",
+    "options": {
+      "words": "I need to hear that they understand what giving means in my family.",
+      "time": "I need us to go shopping together and make a day of it.",
+      "acts": "I need them to take over the wrapping, the posting and the lists.",
+      "gifts": "I'd love them to put real thought into the present for my parents.",
+      "touch": "I'd love us to do the shopping hand in hand."
+    },
+    "talk": "What did gift-giving look like in your family?"
+  },
+  {
+    "id": "m13",
+    "status": "active",
+    "added": "2026-12-23",
+    "text": "You want to treat yourself to something that isn't strictly necessary, and you feel guilty about it.",
+    "options": {
+      "words": "I need them to tell me I deserve it and that it's okay to spend on myself.",
+      "time": "I need them to come shopping with me and enjoy it.",
+      "acts": "I need them to help me find room in the budget for it.",
+      "gifts": "I'd love them to surprise me by buying it for me.",
+      "touch": "I need a hug from them that says they're happy for me."
+    },
+    "talk": "What do you find hard to spend money on?"
+  },
+  {
+    "id": "m14",
+    "status": "active",
+    "added": "2026-12-23",
+    "text": "You're planning a trip together, and you have very different budgets in mind.",
+    "options": {
+      "words": "I need them to ask what kind of trip would make me happy, and listen.",
+      "time": "I need us to plan it together over an evening, so we both shape it.",
+      "acts": "I need them to research options that work for both budgets.",
+      "gifts": "I'd love them to cover one special thing on the trip as a treat.",
+      "touch": "I need us to stay close and relaxed while we work it out."
+    },
+    "talk": "What makes a trip feel worth the money to you?"
+  },
+  {
+    "id": "m15",
+    "status": "active",
+    "added": "2026-12-23",
+    "text": "They paid off a bill or a debt of yours without telling you first.",
+    "options": {
+      "words": "I need them to talk to me before making a big money decision about my life.",
+      "time": "I need us to sit down and talk about how we handle each other's money.",
+      "acts": "I need them to let me pay them back in a way that feels fair to me.",
+      "gifts": "I'd accept it happily if they told me it was a gift with no strings attached.",
+      "touch": "I need them to hold me and tell me they did it out of love."
+    },
+    "talk": "Where's the line between helping and taking over?"
+  },
+  {
+    "id": "m16",
+    "status": "active",
+    "added": "2026-12-23",
+    "text": "You're both stressed about a big unexpected expense, like a car repair or a vet bill.",
+    "options": {
+      "words": "I need them to say, \"We'll figure it out. We always do.\"",
+      "time": "I need us to sit down together and make a plan tonight.",
+      "acts": "I need them to make the phone calls and get the quotes.",
+      "gifts": "I'd love them to bring home a small treat anyway, so it isn't all bad news.",
+      "touch": "I need them to hold me while I worry about it."
+    },
+    "talk": "How do you cope when money is suddenly tight?"
+  },
+  {
+    "id": "m17",
+    "status": "active",
+    "added": "2026-12-23",
+    "text": "You got a raise or a bonus, and you want it to feel like a shared win.",
+    "options": {
+      "words": "I need them to tell me how proud they are of me.",
+      "time": "I need us to celebrate together with a night out.",
+      "acts": "I need them to help me decide what to do with it.",
+      "gifts": "I'd love to spend some of it on something special for the two of us.",
+      "touch": "I need a big celebration hug the moment I tell them."
+    },
+    "talk": "What would you want to do with our first big win?"
+  },
+  {
+    "id": "m18",
+    "status": "active",
+    "added": "2026-12-23",
+    "text": "You're deciding whether to combine your finances, and it feels like a big step.",
+    "options": {
+      "words": "I need to hear that they trust me, and that I can ask them anything about money.",
+      "time": "I need several unrushed conversations with them before we decide.",
+      "acts": "I need them to show me their full financial picture, debts included.",
+      "gifts": "I'd love them to keep a small fund for each of us that needs no explaining.",
+      "touch": "I need us to do the paperwork side by side, close together."
+    },
+    "talk": "What would sharing money mean to you?"
+  }
+]

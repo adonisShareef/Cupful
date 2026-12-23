@@ -1,0 +1,257 @@
+[
+  {
+    "id": "j01",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "You got the news you'd been hoping for, and you call them first.",
+    "options": {
+      "words": "I want them to be even louder about it than I am.",
+      "time": "I want them to drop the rest of their day to celebrate with me.",
+      "acts": "I want them to round up the people who matter to me.",
+      "gifts": "I want something small to remember the day by.",
+      "touch": "I want to be picked up and spun around."
+    },
+    "talk": "How do you like to be celebrated: big or quiet?"
+  },
+  {
+    "id": "j02",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "It's an ordinary Tuesday. Nothing is wrong. What would make it feel like love?",
+    "options": {
+      "words": "I'd love a message telling me why they're glad it's me.",
+      "time": "I'd love an unplanned walk together after dinner.",
+      "acts": "I'd love to find that they already did the chore I was dreading.",
+      "gifts": "I'd love them to bring home my favorite small treat.",
+      "touch": "I'd love a long hug in the hallway for no reason."
+    },
+    "talk": "What's a tiny thing I do that you love?"
+  },
+  {
+    "id": "j03",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "A free Saturday with no obligations. What makes it perfect?",
+    "options": {
+      "words": "I'd love hours of \"remember when\" and \"I love that about you.\"",
+      "time": "I'd love us to go somewhere neither of us has been.",
+      "acts": "I'd love them to plan the whole day so I don't have to decide anything.",
+      "gifts": "I'd love us to wander a market and pick out little things for each other.",
+      "touch": "I'd love a morning in bed that turns into the afternoon."
+    },
+    "talk": "Describe your perfect day with me."
+  },
+  {
+    "id": "j04",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "You're proud of something small that nobody else would care about.",
+    "options": {
+      "words": "I want them to ask questions and get excited with me.",
+      "time": "I want them to sit down and let me show them all of it.",
+      "acts": "I want them to help me take it one step further.",
+      "gifts": "I'd love them to get me something that helps me do more of it.",
+      "touch": "I want a proud squeeze."
+    },
+    "talk": "What are you quietly proud of?"
+  },
+  {
+    "id": "j05",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "You're on vacation together.",
+    "options": {
+      "words": "I'd love to hear them say how happy and relaxed I look.",
+      "time": "I'd love their full attention, with no work email.",
+      "acts": "I'd love them to handle the bookings and the directions.",
+      "gifts": "I'd love a souvenir they bought in secret while I wasn't looking.",
+      "touch": "I'd love to hold hands everywhere we go."
+    },
+    "talk": "What was our best trip, and what made it the best?"
+  },
+  {
+    "id": "j06",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "It's the first properly cold night of winter.",
+    "options": {
+      "words": "I'd love us to read to each other or trade stories.",
+      "time": "I'd love a movie marathon where I get to choose.",
+      "acts": "I'd love them to make the hot chocolate and fetch the blankets.",
+      "gifts": "I'd love a new pair of fuzzy socks, wrapped up.",
+      "touch": "I'd love us to share one blanket even though we own two."
+    },
+    "talk": "What makes you feel cozy and safe?"
+  },
+  {
+    "id": "j07",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "You're apart for the day and something makes them think of you.",
+    "options": {
+      "words": "I'd love a voice note telling me they thought of me.",
+      "time": "I'd love a call on their lunch break.",
+      "acts": "I'd love them to quietly run the errand I've been putting off.",
+      "gifts": "I'd love them to bring home the thing that reminded them of me.",
+      "touch": "I'd love to be greeted at the door like I've been gone a month."
+    },
+    "talk": "What reminds you of me when we're apart?"
+  },
+  {
+    "id": "j08",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "You're dressed up for an event.",
+    "options": {
+      "words": "I want them to stop, look at me, and tell me how I look.",
+      "time": "I want them to stay at my side all night.",
+      "acts": "I want them to have the car, the tickets and the umbrella sorted.",
+      "gifts": "I'd love a flower or a small accessory they got for the occasion.",
+      "touch": "I want their hand on the small of my back."
+    },
+    "talk": "When do you feel most attractive?"
+  },
+  {
+    "id": "j09",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "Looking back over this year together, what do you want more of?",
+    "options": {
+      "words": "I want more of the times they said exactly what I needed to hear.",
+      "time": "I want more of the long days with only each other.",
+      "acts": "I want more of the times they showed up and handled things for me.",
+      "gifts": "I want more of the little surprises.",
+      "touch": "I want more of the quiet moments wrapped up together."
+    },
+    "talk": "What was the best moment of our year?",
+    "prompt": "Which is truest for you?"
+  },
+  {
+    "id": "j10",
+    "status": "active",
+    "added": "2026-12-22",
+    "give": true,
+    "text": "Your partner has a big win. How do you celebrate them?",
+    "options": {
+      "words": "I'd give a toast or write a letter about how they earned it.",
+      "time": "I'd plan a whole day around them.",
+      "acts": "I'd throw the party and handle every detail.",
+      "gifts": "I'd buy the gift they'd never buy for themselves.",
+      "touch": "I'd smother them in hugs."
+    },
+    "talk": "Have I ever under-celebrated something of yours?"
+  },
+  {
+    "id": "j11",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "You're both laughing so hard you can't breathe. What usually gets you there?",
+    "options": {
+      "words": "It's usually our banter and inside jokes.",
+      "time": "It's usually some misadventure we got into together.",
+      "acts": "It's usually one of us trying to help the other and getting it gloriously wrong.",
+      "gifts": "It's usually a ridiculous gag gift.",
+      "touch": "It's usually a tickle fight."
+    },
+    "talk": "What's the hardest we've ever laughed?",
+    "prompt": "Which is truest for the two of you?"
+  },
+  {
+    "id": "j12",
+    "status": "active",
+    "added": "2026-12-22",
+    "text": "It's a holiday morning, just the two of you.",
+    "options": {
+      "words": "I'd love a card with a full page written inside.",
+      "time": "I'd love a whole day with nowhere to be.",
+      "acts": "I'd love to wake up to breakfast made and everything ready.",
+      "gifts": "I'd love a present that proves they were listening months ago.",
+      "touch": "I'd love an extra hour under the covers together."
+    },
+    "talk": "Which tradition should we start this year?"
+  },
+  {
+    "id": "j13",
+    "status": "active",
+    "added": "2026-12-23",
+    "text": "It's the first day of a long weekend with nothing planned.",
+    "options": {
+      "words": "I'd love a slow morning of talking about anything we like.",
+      "time": "I'd love us to pick somewhere on a map and just go.",
+      "acts": "I'd love them to make breakfast while I stay in bed.",
+      "gifts": "I'd love them to come back from the shop with a surprise treat.",
+      "touch": "I'd love a lazy morning curled up together."
+    },
+    "talk": "How should we spend our next free weekend?"
+  },
+  {
+    "id": "j14",
+    "status": "active",
+    "added": "2026-12-23",
+    "text": "You finish a big project you've been working on for months.",
+    "options": {
+      "words": "I'd love them to tell me how proud they are and what they noticed me do.",
+      "time": "I'd love them to take me out to celebrate.",
+      "acts": "I'd love them to take over the housework for the week so I can recover.",
+      "gifts": "I'd love a gift that marks the achievement.",
+      "touch": "I'd love a huge hug the minute I tell them."
+    },
+    "talk": "Which achievement of yours deserves more celebration?"
+  },
+  {
+    "id": "j15",
+    "status": "active",
+    "added": "2026-12-23",
+    "text": "You're watching the sunset together somewhere beautiful.",
+    "options": {
+      "words": "I'd love them to tell me what they're thinking about.",
+      "time": "I'd love us to stay until it's completely dark.",
+      "acts": "I'd love them to have packed a blanket and something to drink.",
+      "gifts": "I'd love them to take a photo of us and print it later.",
+      "touch": "I'd love to lean against them with their arm around me."
+    },
+    "talk": "Where is your favorite place we've been together?"
+  },
+  {
+    "id": "j16",
+    "status": "active",
+    "added": "2026-12-23",
+    "text": "They come home in a great mood.",
+    "options": {
+      "words": "I'd love them to tell me the whole story of their day.",
+      "time": "I'd love them to turn the good mood into a spontaneous night out.",
+      "acts": "I'd love them to use that energy to cook for us.",
+      "gifts": "I'd love them to have picked up something for me on the way.",
+      "touch": "I'd love them to sweep me up in a hug."
+    },
+    "talk": "What puts you in your best mood?"
+  },
+  {
+    "id": "j17",
+    "status": "active",
+    "added": "2026-12-23",
+    "text": "It's your favorite time of year.",
+    "options": {
+      "words": "I'd love them to ask me what I love about it.",
+      "time": "I'd love them to do the seasonal things with me, even the ones they find silly.",
+      "acts": "I'd love them to help me decorate or get everything ready.",
+      "gifts": "I'd love a small seasonal surprise from them.",
+      "touch": "I'd love us to hold hands on a walk."
+    },
+    "talk": "What's your favorite season, and what makes it yours?"
+  },
+  {
+    "id": "j18",
+    "status": "active",
+    "added": "2026-12-23",
+    "text": "You've just had a really good conversation, and you feel close to them.",
+    "options": {
+      "words": "I'd love them to tell me what they enjoyed about it.",
+      "time": "I'd love us to keep talking for another hour.",
+      "acts": "I'd love them to make us something to eat so the evening doesn't have to end.",
+      "gifts": "I'd love them to write down something I said and give it back to me one day.",
+      "touch": "I'd love to fall asleep next to them, still feeling this close."
+    },
+    "talk": "What do we talk about best?"
+  }
+]
