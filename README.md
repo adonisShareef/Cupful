@@ -222,12 +222,19 @@ The baseline of 30 and the 0.7 weight are design choices informed by that resear
 
 The live site is the single file `docs/index.html`. GitHub Pages is set to serve the `docs` folder of the `main` branch, which is free for a public repository.
 
-To update the live site after changing anything:
+### Linking this folder to GitHub (one time)
+
+Double-click `setup-git.bat` in this folder. It needs [Git for Windows](https://git-scm.com/download/win). It connects the folder to https://github.com/adonisShareef/Cupful without changing any file, then commits and pushes anything that differs. It writes what it did to `setup-git.log`. Running it again later simply commits and pushes new changes.
+
+### Updating the live site
 
 ```
 npm run build:pages
+git add -A
+git commit -m "Describe the change"
+git push
 ```
 
-That rebuilds `docs/index.html` with everything (code, styles, fonts) inside it. Commit and push it, and the site updates a minute or two later. The demo button is never included in this build.
+`npm run build:pages` rebuilds `docs/index.html` with everything (code, styles, fonts) inside it. After the push the site updates a minute or two later. The first push opens a browser window to sign in to GitHub. The demo button is never included in this build.
 
 `github-pages-deploy.yml` is an optional alternative: moved into `.github/workflows/`, it makes GitHub build and publish on every push, with Pages set to "GitHub Actions" as its source.
