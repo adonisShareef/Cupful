@@ -344,3 +344,5 @@ p .link { display: block; min-height: 44px; }
 .report .panel h2 { font-size: 1.5rem; }
 .report-head { border-bottom: 0; }
 @media print { .screen.report > * { margin-bottom: 0.5rem; } .report .panel .radar { max-width: 11rem; } .report .panel h2 { font-size: 1.15rem; } .blend { padding: 0; } }
+
+.credit { text-align: center; color: var(--muted); font-size: 0.8rem; padding-top: 0.25rem; }

@@ -5,7 +5,7 @@ import Radar from '../components/Radar.jsx';
 import { IDS, LANG } from '../data/languages.js';
 import { archetypeFor, coupleFor } from '../data/archetypes.js';
 import { ranked, scores } from '../lib/game.js';
-import { APP_NAME } from '../config.js';
+import { APP_NAME, CREDIT } from '../config.js';
 
 const CHECK = [
   { id: 'yes', label: 'Yes' },
@@ -399,6 +399,7 @@ function Report({ names, sum, checkin, promise, onBack }) {
       </section>
 
       <p className="fine">{DISCLAIMER} Full references are listed in the game under "See the research".</p>
+      <footer className="credit">{APP_NAME}. {CREDIT}.</footer>
 
       <button className="btn primary no-print" onClick={() => { try { window.print(); } catch { /* preview frames block printing */ } }}>Print or save as PDF</button>
       <p className="fine center no-print">If nothing happens, use your browser's own Print or Share menu.</p>

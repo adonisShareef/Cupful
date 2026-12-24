@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import Cup from '../components/Cup.jsx';
 import ConfirmButton from '../components/ConfirmButton.jsx';
 import { LANGS } from '../data/languages.js';
-import { APP_NAME, TAGLINE } from '../config.js';
+import { APP_NAME, CREDIT, TAGLINE } from '../config.js';
 import { SCENARIOS } from '../data/scenarios/index.js';
 
 export default function Home({ store, onStart, onDemo, onAbout, onResearch, onDone, onReset }) {
@@ -62,6 +62,7 @@ export default function Home({ store, onStart, onDemo, onAbout, onResearch, onDo
       {played && (
         <ConfirmButton label="Erase saved profiles and scores" confirmLabel="Tap again to erase everything" onConfirm={onReset} />
       )}
+      <footer className="credit">{CREDIT}</footer>
     </main>
   );
 }
